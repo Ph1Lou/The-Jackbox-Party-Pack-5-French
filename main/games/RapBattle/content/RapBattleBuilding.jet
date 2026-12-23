@@ -1,0 +1,139 @@
+{
+    "content": [
+        {
+            "id": "001",
+            "name": "Jackbox Games (à l'abandon)",
+            "giveTrophy":true
+        },
+        {
+            "id": "002",
+            "name": "Binjpipe",
+            "giveTrophy":false
+        },
+        {
+            "id": "003",
+            "name": "un immeuble hors de prix",
+            "giveTrophy":false
+        },
+        {
+            "id": "004",
+            "name": "Tour commémorative Mike Bilder",
+            "giveTrophy":false
+        },
+        {
+            "id": "005",
+            "name": "Palais du Micro Lâché",
+            "giveTrophy":false
+        },
+        {
+            "id": "006",
+            "name": "École d'art Allard Laban",
+            "giveTrophy":false
+        },
+        {
+            "id": "007",
+            "name": "un immeuble tout ce qu'il y a de plus normal",
+            "giveTrophy":false
+        },
+        {
+            "id": "008",
+            "name": "Université en ligne Ben Jacobs, campus hors ligne",
+            "giveTrophy":false
+        },
+        {
+            "id": "009",
+            "name": "La Tour prend garde",
+            "giveTrophy":false
+        },
+        {
+            "id": "010",
+            "name": "Explosifs Discount SARL",
+            "giveTrophy":false
+        },
+        {
+            "id": "011",
+            "name": "Constructions Jean Bâtit",
+            "giveTrophy":false
+        },
+        {
+            "id": "012",
+            "name": "Entrepôt de fournitures pour entrepôts",
+            "giveTrophy":false
+        },
+        {
+            "id": "013",
+            "name": "Immeuble Le Tordusier",
+            "giveTrophy":false
+        },
+        {
+            "id": "014",
+            "name": "Pas du tout un repaire secret",
+            "giveTrophy":false
+        },
+        {
+            "id": "015",
+            "name": "Hôpital pour chiots",
+            "giveTrophy":false
+        },
+        {
+            "id": "016",
+            "name": "Chez Ken, objets fragiles en gros",
+            "giveTrophy":false
+        },
+        {
+            "id": "017",
+            "name": "Parking des indics",
+            "giveTrophy":false
+        },
+        {
+            "id": "018",
+            "name": "Remèdes Miracles & Cie",
+            "giveTrophy":false
+        },
+        {
+            "id": "019",
+            "name": "Centre des Trucs et Machins Importants",
+            "giveTrophy":false
+        },
+        {
+            "id": "020",
+            "name": "Institut Metlamain-Gauche",
+            "giveTrophy":false
+        },
+        {
+            "id": "021",
+            "name": "Centre Nemdétruizépas-Siouplé",
+            "giveTrophy":false
+        },
+        {
+            "id": "022",
+            "name": "Musée d'art du futur",
+            "giveTrophy":false
+        },
+        {
+            "id": "023",
+            "name": "Porcelaines L'Éléphant",
+            "giveTrophy":false
+        },
+        {
+            "id": "024",
+            "name": "Immeuble Titanic",
+            "giveTrophy":false
+        },
+        {
+            "id": "025",
+            "name": "Les Tours de Guy",
+            "giveTrophy":false
+        },
+        {
+            "id": "026",
+            "name": "Tour Lapression-Monte",
+            "giveTrophy":false
+        },
+        {
+            "id": "027",
+            "name": "Banque de Confiance Bien Établie",
+            "giveTrophy":false
+        }
+    ]
+}

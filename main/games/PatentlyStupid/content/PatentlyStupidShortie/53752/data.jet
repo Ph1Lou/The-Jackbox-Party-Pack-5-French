@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"Noël | mon anniversaire | mon rendez-vous chez le dentiste","n":"Decoys"},{"t":"S","v":"Je n'ai pas hâte d'être à <BLANK> !","n":"PromptText"},{"s":"TOBY: Je n'ai pas du tout hâte d'y être !","t":"A","v":"767108_1","n":"PromptAudio"}]}

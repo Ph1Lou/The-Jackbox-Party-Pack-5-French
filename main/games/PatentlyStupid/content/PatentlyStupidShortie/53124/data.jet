@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"l'océan | ma mère | mon chat","n":"Decoys"},{"t":"S","v":"Trop froid ! C'est ce que je dis de <BLANK> !","n":"PromptText"},{"s":"TOBY: Trop froid ! C'est ce que je dis de ÇA !","t":"A","v":"759036_1","n":"PromptAudio"}]}

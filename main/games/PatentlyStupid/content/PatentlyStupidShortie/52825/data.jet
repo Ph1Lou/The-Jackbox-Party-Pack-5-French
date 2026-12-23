@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"l'avion|les voitures de sport|le caviar","n":"Decoys"},{"t":"S","v":"Pourquoi c'est si cher, <BLANK> ?!","n":"PromptText"},{"s":"TOBY: Pourquoi c'est si cher, ÇA ?!","t":"A","v":"755431_1","n":"PromptAudio"}]}

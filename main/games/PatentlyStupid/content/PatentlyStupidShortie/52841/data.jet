@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"vieilles chaussettes|cafards morts|rouleaux de PQ vides","n":"Decoys"},{"t":"S","v":"Chez moi, ça traîne partout : trop de <BLANK> !","n":"PromptText"},{"s":"TOBY: Chez moi, ça traîne partout : trop de ÇA !","t":"A","v":"755656_1","n":"PromptAudio"}]}

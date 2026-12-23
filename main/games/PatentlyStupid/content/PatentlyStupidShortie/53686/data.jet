@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"manger une raclette | empailler des souris | finir mon scénario","n":"Decoys"},{"t":"S","v":"On n'a jamais assez de temps pour <BLANK> !","n":"PromptText"},{"s":"TOBY: On n'a jamais assez de temps pour faire ÇA !","t":"A","v":"766445_1","n":"PromptAudio"}]}

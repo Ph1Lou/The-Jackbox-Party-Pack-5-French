@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"brocolis|sauterelles|gazon","n":"Decoys"},{"t":"S","v":"Il me faut plus de <BLANK> dans mon régime.","n":"PromptText"},{"s":"TOBY: Il me faut plus de ÇA dans mon régime.","t":"A","v":"755897_1","n":"PromptAudio"}]}

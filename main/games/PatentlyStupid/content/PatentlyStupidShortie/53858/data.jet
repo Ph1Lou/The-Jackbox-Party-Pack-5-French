@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"ma col\u00e8re | la nullit\u00e9 de ma vie | les fant\u00f4mes","n":"Decoys"},{"t":"S","v":"Il me faut un moyen de mesurer <BLANK> !","n":"PromptText"},{"s":"TOBY: Il me faut vraiment un moyen de mesurer \u00c7A !","t":"A","v":"767674_1","n":"PromptAudio"}]}

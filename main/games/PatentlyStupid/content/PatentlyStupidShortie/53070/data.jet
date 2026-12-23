@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"palourdes | compliments | sucettes","n":"Decoys"},{"t":"S","v":"J'ai toujours une envie folle de <BLANK> !","n":"PromptText"},{"s":"TOBY: J'ai toujours une envie folle de ÇA !","t":"A","v":"758441_2","n":"PromptAudio"}]}

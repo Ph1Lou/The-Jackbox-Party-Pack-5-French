@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"mes médicaments | mes sandwichs | ma dignité","n":"Decoys"},{"t":"S","v":"Des animaux sauvages mangent sans arrêt <BLANK> !","n":"PromptText"},{"s":"TOBY: Des animaux sauvages mangent sans arrêt ÇA !","t":"A","v":"765689_1","n":"PromptAudio"}]}

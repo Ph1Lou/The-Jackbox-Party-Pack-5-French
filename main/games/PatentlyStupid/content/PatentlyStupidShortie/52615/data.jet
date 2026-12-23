@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"le baseball|le ménage|le jardinage","n":"Decoys"},{"t":"S","v":"Il doit bien y avoir un moyen de rendre <BLANK> moins ennuyeux !","n":"PromptText"},{"s":"TOBY: Il doit bien y avoir un moyen de rendre ÇA moins ennuyeux !","t":"A","v":"752559_1","n":"PromptAudio"}]}

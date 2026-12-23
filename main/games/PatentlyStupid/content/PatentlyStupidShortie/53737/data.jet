@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"Le chocolat | La t\u00e9l\u00e9-r\u00e9alit\u00e9 | Prendre un bain","n":"Decoys"},{"t":"S","v":"<BLANK>, \u00e7a ne me satisfait plus !","n":"PromptText"},{"s":"TOBY: \u00c7A, \u00e7a ne me satisfait plus !","t":"A","v":"766913_1","n":"PromptAudio"}]}

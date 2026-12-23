@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"des combats de chiens | des traces de doigts | des pubs","n":"Decoys"},{"t":"S","v":"Chaque fois que j'allume la télé, je vois <BLANK>.","n":"PromptText"},{"s":"TOBY: Chaque fois que j'allume la télé, je vois ÇA.","t":"A","v":"757487_2","n":"PromptAudio"}]}

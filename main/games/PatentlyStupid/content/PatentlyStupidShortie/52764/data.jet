@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"les insectes|les serpents|les gens louches","n":"Decoys"},{"t":"S","v":"J'attire toujours <BLANK> !","n":"PromptText"},{"s":"TOBY: J'attire toujours ÇA !","t":"A","v":"754678_1","n":"PromptAudio"}]}

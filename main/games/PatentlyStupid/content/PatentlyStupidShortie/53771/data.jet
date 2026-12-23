@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"un gros repas | un match de hockey | un film de Godzilla","n":"Decoys"},{"t":"S","v":"Je suis toujours triste apr\u00e8s <BLANK> !","n":"PromptText"},{"s":"TOBY: Je suis toujours si triste apr\u00e8s \u00c7A !","t":"A","v":"767291_1","n":"PromptAudio"}]}

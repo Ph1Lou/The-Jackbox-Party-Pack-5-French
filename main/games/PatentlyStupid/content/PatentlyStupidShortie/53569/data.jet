@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"me faire tatouer | apprendre l'allemand | adopter un lapin","n":"Decoys"},{"t":"S","v":"Mon grand regret : n'avoir jamais pu <BLANK> !","n":"PromptText"},{"s":"TOBY: Mon grand regret : n'avoir jamais pu faire ÇA !","t":"A","v":"764975_1","n":"PromptAudio"}]}

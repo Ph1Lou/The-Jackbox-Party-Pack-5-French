@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"le bal du lycée | la tarte aux pommes | une balade romantique sur la plage","n":"Decoys"},{"t":"S","v":"Ce qui me fait pleurer à tous les coups, c'est <BLANK> !","n":"PromptText"},{"s":"TOBY: Ce qui me fait pleurer à tous les coups, c'est ÇA !","t":"A","v":"764612_1","n":"PromptAudio"}]}

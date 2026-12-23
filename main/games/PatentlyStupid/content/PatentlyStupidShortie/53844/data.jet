@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"une coupe de cheveux|un trajet en ascenseur|l'op\u00e9ra","n":"Decoys"},{"t":"S","v":"Je d\u00e9teste parler pendant <BLANK> !","n":"PromptText"},{"s":"TOBY: Je d\u00e9teste parler pendant \u00c7A !","t":"A","v":"767632_1","n":"PromptAudio"}]}

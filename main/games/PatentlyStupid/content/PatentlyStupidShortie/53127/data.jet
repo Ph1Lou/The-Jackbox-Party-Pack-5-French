@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"rendez-vous chez le dentiste | une coupe affreuse | une meute de loups aux trousses","n":"Decoys"},{"t":"S","v":"On m'attend au tribunal, mais j'ai <BLANK> !","n":"PromptText"},{"s":"TOBY: On m'attend au tribunal, mais j'ai aussi \u00c7A !","t":"A","v":"759045_1","n":"PromptAudio"}]}

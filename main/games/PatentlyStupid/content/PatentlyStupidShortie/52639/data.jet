@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"mes cheveux|mes années de fac|mon euro","n":"Decoys"},{"t":"S","v":"J'aimerais tellement retrouver <BLANK> !","n":"PromptText"},{"s":"TOBY: J'aimerais tellement retrouver ÇA !","t":"A","v":"752753_1","n":"PromptAudio"}]}

@@ -2,841 +2,841 @@
   "episodeid": 1368,
   "content": [
     {
-      "decoys": "tuba |terrain de football |réfrigérateur",
+      "decoys": "un tuba | un terrain de foot | un frigo",
       "x": false,
       "id": 53762,
-      "prompt": "Je devrais vraiment utiliser un(e) plus petit(e) <BLANK>!"
+      "prompt": "Il me faudrait vraiment <BLANK> en plus petit !"
     },
     {
-      "decoys": "le petit-déjeuner | la danse classique | l'amusement",
+      "decoys": "le petit-déjeuner | le tribunal | le karaoké",
       "x": false,
       "id": 53761,
-      "prompt": "Je souhaite que <BLANK> soit plus amusant!"
+      "prompt": "J'aimerais que <BLANK> soit plus amusant !"
     },
     {
-      "decoys": "L'environnement | Mon bas du dos |les baleines",
+      "decoys": "l'environnement | le bas de mon dos | les baleines",
       "x": false,
       "id": 53760,
-      "prompt": "Je voudrais soutenir <BLANK>!"
+      "prompt": "J'aimerais soutenir <BLANK> !"
     },
     {
-      "decoys": "Le temps | Un nouveau film Marvel | un ours",
+      "decoys": "du soleil | un nouveau film Marvel | des ours",
       "x": false,
       "id": 53759,
-      "prompt": "J'aimerais savoir quand <BLANK> Arrive!"
+      "prompt": "J'aimerais être au courant dès qu'il y a <BLANK> !"
     },
     {
-      "decoys": "blog |groupe de garage |nouvelle coupe de cheveux",
+      "decoys": "mon blog | mon groupe de rock | ma nouvelle coupe",
       "x": false,
       "id": 53758,
-      "prompt": "Je veux que les gens sachent tout sur mon/ma <BLANK>!"
+      "prompt": "Je veux que tout le monde connaisse <BLANK> !"
     },
     {
-      "decoys": "les mariages | ma chemise | le moment",
+      "decoys": "les mariages | mes chemises | l'ambiance",
       "x": false,
       "id": 53757,
-      "prompt": "Je continue de ruiner <BLANK>!"
+      "prompt": "Je n'arrête pas de gâcher <BLANK> !"
     },
     {
-      "decoys": "les caves | mes sentiments pour la crème glacée |la lune",
+      "decoys": "des grottes | mes sentiments pour la glace | la Lune",
       "x": false,
       "id": 53756,
-      "prompt": "J'ai toujours voulu explorer <BLANK>!"
+      "prompt": "J'ai toujours voulu explorer <BLANK> !"
     },
     {
-      "decoys": "embarassé |attaqué par des oiseaux |engueuler",
+      "decoys": "embrasser | attaquer par des oiseaux | engueuler",
       "x": false,
       "id": 53755,
-      "prompt": "J'en ai marre d'être <BLANK> chaque jour!"
+      "prompt": "J'en ai marre de me faire <BLANK> tous les jours !"
     },
     {
-      "decoys": "intelligent | capable de voir dans le noir |chic",
+      "decoys": "intelligent | à l'aise dans le noir | malodorant",
       "x": false,
       "id": 53754,
-      "prompt": "J'aimerais être plus <BLANK>!"
+      "prompt": "J'aimerais être plus <BLANK> !"
     },
     {
-      "decoys": "manger | caca | baver",
+      "decoys": "des miettes | du caca d'oiseau | toutes les responsabilités",
       "x": false,
       "id": 53753,
-      "prompt": "Je continue à me faire <BLANK> sur moi!"
+      "prompt": "Je finis toujours avec <BLANK> sur moi !"
     },
     {
-      "decoys": "passer Nöel en famille | aller à l'école | aller chez le dentiste",
+      "decoys": "Noël | mon anniversaire | mon rendez-vous chez le dentiste",
       "x": false,
       "id": 53752,
-      "prompt": "Je ne suis pas impatient de <BLANK>!"
+      "prompt": "Je n'ai pas hâte d'être à <BLANK> !"
     },
     {
-      "decoys": "le chocolat | la télé-réalité | la baignade",
+      "decoys": "Le chocolat | La télé-réalité | Prendre un bain",
       "x": false,
       "id": 53737,
-      "prompt": "<BLANK> ne me satisfait plus!"
+      "prompt": "<BLANK>, ça ne me satisfait plus !"
     },
     {
-      "decoys": "blagues |Sous-vêtements |identité",
+      "decoys": "mes blagues | mes sous-vêtements | mon identité",
       "x": false,
       "id": 53736,
-      "prompt": "Je suis fatigué des gens empruntant mon/ma/mes <BLANK>!"
+      "prompt": "J'en ai marre qu'on m'emprunte <BLANK> !"
     },
     {
-      "decoys": "mon père |Un cadeau de mariage |mon chien",
+      "decoys": "mon père | un mariage | le chien qui a déjà tout",
       "x": false,
       "id": 53735,
-      "prompt": "Je ne sais jamais quoi acheter pour <BLANK>!"
+      "prompt": "Je ne sais jamais quel cadeau acheter pour <BLANK> !"
     },
     {
-      "decoys": "parle |change la couche de mon bébé | regarde un film",
+      "decoys": "parler | changer la couche de mon bébé | regarder un film",
       "x": false,
       "id": 53734,
-      "prompt": "Je continue à me faire interrompre quand je <BLANK>!"
+      "prompt": "On m'interrompt toujours quand je veux <BLANK> !"
     },
     {
-      "decoys": "toi |chat |faire de la gym",
+      "decoys": "un derrière | un chat | une salle de sport",
       "x": false,
       "id": 53733,
-      "prompt": "J'ai besoin de <BLANK>!"
+      "prompt": "Il me faut <BLANK> de grand luxe !"
     },
     {
-      "decoys": "voyager dans le temps | perdre mon esprit | faire une fustigation spontanée",
+      "decoys": "voyager dans le temps | perdre la boule | prendre feu spontanément",
       "x": false,
       "id": 53732,
-      "prompt": "Si il y a un véritable risque, je dois <BLANK>!"
+      "prompt": "Il y a un vrai risque que je finisse par <BLANK> !"
     },
     {
-      "decoys": "chiens | animaux de compagnie | chats",
+      "decoys": "laisser un pourboire | caresser un chat | roter",
       "x": false,
       "id": 53731,
-      "prompt": "Je ne connais pas grand chose par rapport à/aux <BLANK>!"
+      "prompt": "Je ne sais jamais à quel point il faut <BLANK> !"
     },
     {
-      "decoys": "crier | taper | casser",
+      "decoys": "ma santé mentale | un cochon bien huilé | ma jeunesse",
       "x": false,
       "id": 53730,
-      "prompt": "Je ne peux pas me retenir de <BLANK>!"
+      "prompt": "Je n'arrive pas à garder <BLANK> !"
     },
     {
-      "decoys": "de banque |mon attitude envers le quinoa |ma danse",
+      "decoys": "de banque | d'attitude envers le quinoa | mes pas de danse",
       "x": false,
       "id": 53729,
-      "prompt": "J'ai besoin de changer <BLANK>, maintenant!"
+      "prompt": "Il faut que je change <BLANK>, et vite !"
     },
     {
-      "decoys": "mon pc |une tortue |un escargot",
+      "decoys": "Westworld | ma tortue | mon PC",
       "x": false,
       "id": 53728,
-      "prompt": "Je ne supporte pas à quel point <BLANK> est lent"
+      "prompt": "Je ne supporte pas la lenteur de <BLANK> !"
     },
     {
-      "decoys": "nez |vieille voiture |grand pied",
+      "decoys": "mon nez | ma vieille voiture | mes grands pieds",
       "x": false,
       "id": 53727,
-      "prompt": "Les gens regardent toujours mon/ma <BLANK>!"
+      "prompt": "Les gens fixent toujours <BLANK> !"
     },
     {
-      "decoys": "Swing Dancing |les années 1980 |cavernes",
+      "decoys": "la danse swing | l'année 1985 | la préhistoire",
       "x": false,
       "id": 53725,
-      "prompt": "Les bon(nes) vieux(lles) <BLANK> me manquent!"
+      "prompt": "Le bon vieux temps me manque, celui de <BLANK> !"
     },
     {
-      "decoys": "Sous-sol |nez |banquet",
+      "decoys": "ma cave | mon nez | mon seau",
       "x": false,
       "id": 53724,
-      "prompt": "Mes/mon/ma <BLANK> a une fuite!"
+      "prompt": "Au secours, <BLANK> fuit !"
     },
     {
-      "decoys": "aller à Vénus |sauver les baleines |manger une mouche",
+      "decoys": "aller sur Vénus | sauver les baleines | voler",
       "x": false,
       "id": 53723,
-      "prompt": "Je veux être la première personne à <BLANK>!"
+      "prompt": "Je veux être la première personne à <BLANK> !"
     },
     {
-      "decoys": "Bouger |Aller à la classe de Zumba |Prendre une douche",
+      "decoys": "faire du roller | suivre un cours de zumba | prendre une douche",
       "x": false,
       "id": 53722,
-      "prompt": "J'aimerais avoir l'énergie pour <BLANK>!"
+      "prompt": "J'aimerais avoir l'énergie de <BLANK> !"
     },
     {
-      "decoys": "anniversaire |Nom |pointure",
+      "decoys": "mon anniversaire | mon prénom | ma pointure",
       "x": false,
       "id": 53721,
-      "prompt": "Mon conjoint continue d'oublier mon/ma <BLANK>!"
+      "prompt": "Mon conjoint oublie toujours <BLANK> !"
     },
     {
-      "decoys": "Chaussures |Jouets |fromage",
+      "decoys": "mes chaussures | mes jouets | mon fromage",
       "x": false,
       "id": 53720,
-      "prompt": "J'ai besoin d'un endroit juste pour mon/mes/ma <BLANK>!"
+      "prompt": "Il me faut un endroit rien que pour <BLANK> !"
     },
     {
-      "decoys": "ma collection de films |mes pensées |une vente de cuisson",
+      "decoys": "ma collection de films | mes pensées | une vente de gâteaux",
       "x": false,
       "id": 53719,
-      "prompt": "J'ai besoin d'organiser <BLANK>!"
+      "prompt": "Il faut que j'organise <BLANK> !"
     },
     {
-      "decoys": "trop fait d'enfants |des instructions de Moscou |Trop de crème glacée",
+      "decoys": "trop de visites | des ordres de Moscou | trop de crème glacée",
       "x": false,
       "id": 53691,
-      "prompt": "Je pense que mes parents ont <BLANK>!"
+      "prompt": "J'ai l'impression que mes parents reçoivent <BLANK> !"
     },
     {
-      "decoys": "la banque |Ma salle à manger |mon fan club",
+      "decoys": "ma banque | ma salle à manger | mon fan-club",
       "x": false,
       "id": 53688,
-      "prompt": "<BLANK> est trop encombré."
+      "prompt": "Il y a beaucoup trop de monde dans <BLANK>."
     },
     {
-      "decoys": "manger gumbo | manger |Terminer mon scénario",
+      "decoys": "manger une raclette | empailler des souris | finir mon scénario",
       "x": false,
       "id": 53686,
-      "prompt": "Il n'y a jamais assez de temps pour <BLANK>!"
+      "prompt": "On n'a jamais assez de temps pour <BLANK> !"
     },
     {
-      "decoys": "publicités hypothécaires |la perte de cheveux | cheveux blancs",
+      "decoys": "la pub pour les obsèques | la perte de mes cheveux | mon rajeunissement",
       "x": false,
       "id": 53684,
-      "prompt": "Je déteste vieillir à cause de/des <BLANK>!"
+      "prompt": "Je déteste vieillir à cause de <BLANK> !"
     },
     {
-      "decoys": "Chaises | travailleurs |poneys",
+      "decoys": "chaises | gens intéressants | poneys",
       "x": false,
       "id": 53630,
-      "prompt": "Mon travail a besoin de plus de <BLANK>!"
+      "prompt": "À mon travail, il faudrait plus de <BLANK> !"
     },
     {
-      "decoys": "mon portefeuille | mon pantalon |Comment les aliments fonctionnent",
+      "decoys": "mon portefeuille | mon pantalon | comment on mange",
       "x": false,
       "id": 53629,
-      "prompt": "J'oublie toujours <BLANK> quand je voyage!"
+      "prompt": "J'oublie toujours <BLANK> quand je voyage !"
     },
     {
-      "decoys": "fais de la Polka | porte un tuba |fais du parachute",
+      "decoys": "danser la polka | jouer du tuba | sauter en parachute",
       "x": false,
       "id": 53628,
-      "prompt": "Je suis seulement heureux quand je <BLANK>!"
+      "prompt": "Mon seul vrai bonheur, c'est de <BLANK> !"
     },
     {
-      "decoys": "travailler |cuisiner |faire mes impôts",
+      "decoys": "repasser | cuisiner | remplir ma déclaration d'impôts",
       "x": false,
       "id": 53627,
-      "prompt": "Je suis tellement endormi quand je dois <BLANK>!"
+      "prompt": "J'ai sommeil dès que je dois <BLANK> !"
     },
     {
-      "decoys": "casse ma chemise |mange un gâteau |parle français",
+      "decoys": "déchirer ma chemise | manger un gâteau entier | parler français",
       "x": false,
       "id": 53625,
-      "prompt": "Quand je me fâche, je <BLANK> !!!"
+      "prompt": "Quand je me fâche, je peux <BLANK> !!!"
     },
     {
-      "decoys": "la banane |le chien |la poubelle de 10 semaines",
+      "decoys": "la banane | le chien | la poubelle vieille de 10 semaines",
       "x": false,
       "id": 53624,
-      "prompt": "Ma maison sent toujours <BLANK>!"
+      "prompt": "Chez moi, ça sent toujours <BLANK> !"
     },
     {
-      "decoys": "Médecin |Sandwich |dignité",
+      "decoys": "mes médicaments | mes sandwichs | ma dignité",
       "x": false,
       "id": 53623,
-      "prompt": "Les animaux sauvages continuent à manger mon/mes/ma <BLANK>!"
+      "prompt": "Des animaux sauvages mangent sans arrêt <BLANK> !"
     },
     {
-      "decoys": "les enfants | le vent | trop de poivre",
+      "decoys": "les enfants | des incendies imprévus | un excès de poivre",
       "x": false,
       "id": 53610,
-      "prompt": "Mes vacances sont toujours ruinées par <BLANK>!"
+      "prompt": "Mes vacances sont toujours gâchées par <BLANK> !"
     },
     {
-      "decoys": "Dort |crie |pleure",
+      "decoys": "dormir | hurler | pleurer",
       "x": false,
       "id": 53609,
-      "prompt": "Je veux avoir la forme pendant que je <BLANK>!"
+      "prompt": "Je veux garder la forme tout en continuant à <BLANK> !"
     },
     {
-      "decoys": "obtenu un tatouage |appris l'allemand |obtenu un lapin",
+      "decoys": "me faire tatouer | apprendre l'allemand | adopter un lapin",
       "x": false,
       "id": 53569,
-      "prompt": "Je regrette que je n'ai jamais <BLANK>!"
+      "prompt": "Mon grand regret : n'avoir jamais pu <BLANK> !"
     },
     {
-      "decoys": "les danses de l'école |la tartes au pomme | les promenades romantiques sur la plage",
+      "decoys": "le bal du lycée | la tarte aux pommes | une balade romantique sur la plage",
       "x": false,
       "id": 53540,
-      "prompt": "<BLANK> me fait toujours pleurer!"
+      "prompt": "Ce qui me fait pleurer à tous les coups, c'est <BLANK> !"
     },
     {
-      "decoys": "une attaque de zombie |le test de mon conducteur |mardi Gras",
+      "decoys": "les zombies | l'examen du permis | Mardi gras",
       "x": false,
       "id": 53539,
-      "prompt": "Je suis inquiet, Je ne suis pas préparé pour <BLANK>!"
+      "prompt": "J'ai peur de ne pas être prêt pour <BLANK> !"
     },
     {
-      "decoys": "promener un lion | voler | me combattre",
+      "decoys": "dompter des lions | sauter en parachute | faire du combat libre",
       "x": false,
       "id": 53533,
       "prompt": "Je veux <BLANK> en toute sécurité !"
     },
     {
-      "decoys": "fais rien |danse |joue aux jeux-vidéos",
+      "decoys": "ne rien faire | danser | jouer aux jeux vidéo",
       "x": false,
       "id": 53528,
-      "prompt": "Je veux aider l'environnement pendant que je <BLANK>!"
+      "prompt": "Je veux aider l'environnement et, en même temps, <BLANK> !"
     },
     {
-      "decoys": "les escaliers | les échelles | des falaises",
+      "decoys": "l'escalier | l'échelle sociale | la liste des meilleures ventes",
       "x": false,
       "id": 53403,
-      "prompt": "J'ai du mal à grimper <BLANK>!"
+      "prompt": "J'ai du mal à grimper en haut de <BLANK> !"
     },
     {
-      "decoys": "les ours | les frais de découvert |la grippe",
+      "decoys": "les ours | les frais de découvert | la grippe",
       "x": false,
       "id": 53402,
-      "prompt": "J'ai besoin de me défendre contre <BLANK>!"
+      "prompt": "Il faut que je me défende contre <BLANK> !"
     },
     {
-      "decoys": "oublie d'être habillé |perds tous mes cheveux |meurs",
+      "decoys": "me déshabiller | perdre tous mes cheveux | mourir",
       "x": false,
       "id": 53396,
-      "prompt": "Quand je parle en public, je <BLANK>."
+      "prompt": "Dès que je parle en public, je me mets à <BLANK>."
     },
     {
-      "decoys": "comment marche le wifi | la politique |Comment utiliser le four",
+      "decoys": "le wifi | la politique | comment marche le four",
       "x": false,
       "id": 53386,
-      "prompt": "J'en ai marre d'avoir mon fils qui m'explique tout le temps <BLANK> Pour moi!"
+      "prompt": "J'en ai marre que mon fils doive m'expliquer <BLANK> !"
     },
     {
-      "decoys": "ma maladresse | des discussions | des gens",
+      "decoys": "la gêne | la conversation | la tenue à choisir",
       "x": false,
       "id": 53385,
-      "prompt": "Je déteste les rencontres à cause de <BLANK>!"
+      "prompt": "Je déteste les rendez-vous amoureux à cause de <BLANK> !"
     },
     {
-      "decoys": "les abeilles |ma salle de bain sale |mes pieds malodorants",
+      "decoys": "mes abeilles | ma salle de bains sale | mes pieds qui puent",
       "x": false,
       "id": 53384,
-      "prompt": "Je n'invite pas les gens à cause de <BLANK>!"
+      "prompt": "Je n'invite personne chez moi à cause de <BLANK> !"
     },
     {
-      "decoys": "mes toilettes |mon hypothèque |une grotte",
+      "decoys": "ma convocation au tribunal | mon crédit immobilier | cette grotte",
       "x": false,
       "id": 53380,
-      "prompt": "J'ai besoin d'un moyen de sortir de <BLANK>!"
+      "prompt": "Il me faut un moyen de me sortir de <BLANK> !"
     },
     {
-      "decoys": "nettoies leurs chambres |se taisent |trouvent un emploi",
+      "decoys": "ranger leur chambre | se taire | trouver du travail",
       "x": false,
       "id": 53379,
-      "prompt": "Je souhaite que mes enfants <BLANK>!"
+      "prompt": "J'aimerais voir mes enfants <BLANK> !"
     },
     {
-      "decoys": "Paix et de calme |Combat ultime |Chili",
+      "decoys": "calme | combat libre | chili",
       "x": false,
       "id": 53378,
-      "prompt": "En vieillissant, j'aurai besoin de plus de <BLANK>!"
+      "prompt": "Plus je vieillis, plus j'ai besoin de <BLANK> !"
     },
     {
-      "decoys": "un lait chaud | une berceuse | un oreiller ferme",
+      "decoys": "lait chaud | berceuse | oreiller bien ferme",
       "x": false,
       "id": 53377,
-      "prompt": "Je ne peux pas dormir sans <BLANK>!"
+      "prompt": "Je ne peux pas dormir sans <BLANK> !"
     },
     {
-      "decoys": "Les musiques avec un trombonne | les attaques de Godzilla | les échantillons de parfum",
+      "decoys": "du trombone | des attaques de Godzilla | des échantillons de parfum",
       "x": false,
       "id": 53372,
-      "prompt": "<BLANK> me stresse!"
+      "prompt": "Toujours <BLANK> ! Ça me stresse !"
     },
     {
-      "decoys": "sauce |chandails laids | la neige",
+      "decoys": "la dinde | mon pull moche | la neige",
       "x": false,
       "id": 53371,
-      "prompt": "Je crains les vacances à cause de/des <BLANK>!"
+      "prompt": "J'appréhende les fêtes à cause de <BLANK> !"
     },
     {
-      "decoys": "Les Simpsons | l'Air propre | les embrassades",
+      "decoys": "les Simpson | l'air pur | les bisous",
       "x": false,
       "id": 53367,
-      "prompt": "Je n'aime pas <BLANK> "
+      "prompt": "Je ne prends plus aucun plaisir avec <BLANK> !"
     },
     {
-      "decoys": "crie |fais des bruits de bisous |Parle comme Yoda",
+      "decoys": "roter | faire des bruits de bisous | parler comme Yoda",
       "x": false,
       "id": 53366,
-      "prompt": "Je gâche mes entretiens d'embauche quand je <BLANK>!"
+      "prompt": "Je rate mes entretiens d'embauche à force de <BLANK> !"
     },
     {
-      "decoys": "Tables de sirop d'érable |mon chien |les parasites",
+      "decoys": "les taches de sirop | mon chien | les parasites",
       "x": false,
       "id": 53362,
-      "prompt": "Je ne peux pas sortir <BLANK> de mes vêtements!"
+      "prompt": "Je n'arrive pas à enlever <BLANK> de mes vêtements !"
     },
     {
-      "decoys": "Juggle |Kickbox |devenir funky",
+      "decoys": "jongler | faire du kickboxing | danser le funk",
       "x": false,
       "id": 53353,
-      "prompt": "Je veux <BLANK> comme je le faisais avant!"
+      "prompt": "Je veux <BLANK> comme au bon vieux temps !"
     },
     {
-      "decoys": "vêtements |Picassos |charisme",
+      "decoys": "mes vêtements | mes Picasso | mon charisme",
       "x": false,
       "id": 53352,
-      "prompt": "Je suis fatigué de mon conjoint en train de prendre mon/ma/mes <BLANK>!"
+      "prompt": "J'en ai marre que mon conjoint me prenne <BLANK> !"
     },
     {
-      "decoys": "Programmer |couper de la viande |être patient",
+      "decoys": "programmer | découper de la viande | patienter",
       "x": false,
       "id": 53349,
-      "prompt": "Je veux juste <BLANK> toute la journée!"
+      "prompt": "Je veux juste <BLANK> toute la journée !"
     },
     {
-      "decoys": "peler de pommes de terre |me laver les mains |convoquer des esprits sombres",
+      "decoys": "éplucher des patates | me laver les mains | invoquer des esprits maléfiques",
       "x": false,
       "id": 53348,
-      "prompt": "Je gaspille trop de temps à <BLANK>!"
+      "prompt": "Je perds trop de temps à <BLANK> !"
     },
     {
-      "decoys": "travailler |Dormir sur un lit d'araignées' | danser au mariage",
+      "decoys": "faire un doctorat | dormir sur une planche à clous | danser aux mariages",
       "x": false,
       "id": 53347,
-      "prompt": "J'ai peur de commencer à <BLANK>!"
+      "prompt": "J'ai peur de commencer à <BLANK> !"
     },
     {
-      "decoys": "ma personnalité | café |l'air",
+      "decoys": "ma personnalité | mon café | l'air",
       "x": false,
       "id": 53325,
-      "prompt": "Je suis insatisfait de la qualité de/du <BLANK>."
+      "prompt": "Je suis très déçu par la qualité de <BLANK>."
     },
     {
-      "decoys": "la nourriture |mon stagiaire | la télé réalité",
+      "decoys": "la nourriture | mon stagiaire | la télé-réalité",
       "x": false,
       "id": 53324,
-      "prompt": "J'ai une relation terrible avec <BLANK>!"
+      "prompt": "J'ai une relation toxique avec <BLANK> !"
     },
     {
-      "decoys": "Beaucoup d'attention | manger des Oreos |Un battement",
+      "decoys": "réclamer de l'attention | manger des Oreo | me faire tabasser",
       "x": false,
       "id": 53322,
-      "prompt": "Je dois me lever au milieu de la nuit pour <BLANK>!"
+      "prompt": "Je me lève en pleine nuit pour <BLANK> !"
     },
     {
-      "decoys": "un yaourt aqueux |Le cycle des nouvelles de 24 heures |les pieds de ma femme",
+      "decoys": "un yaourt trop liquide | l'info en continu | les pieds de ma femme",
       "x": false,
       "id": 53321,
-      "prompt": "Je suis dégoûté par <BLANK>."
+      "prompt": "Ce qui me dégoûte, c'est <BLANK>."
     },
     {
-      "decoys": "la cruauté des animaux |le Changement climatique |les nouveaux épisodes de Star Wars",
+      "decoys": "la cruauté envers les animaux | le changement climatique | le dernier Star Wars",
       "x": false,
       "id": 53320,
-      "prompt": "Je suis en colère contre <BLANK>!"
+      "prompt": "Je suis en colère contre <BLANK> !"
     },
     {
-      "decoys": "être gentil avec mes enfants |préparer le petit déjeuner |travailler",
+      "decoys": "supporter mes enfants | préparer le petit-déjeuner | me tartiner de crème solaire",
       "x": false,
       "id": 53319,
-      "prompt": "Je suis trop fatigué pour <BLANK>!"
+      "prompt": "Je n'ai plus la force de <BLANK> !"
     },
     {
-      "decoys": "Noël | Les problèmes économiques | Les oies atterrissant sur ma tête",
+      "decoys": "Noël | la crise économique | les oies qui se posent sur ma tête",
       "x": false,
       "id": 53165,
-      "prompt": "<BLANK> arrive(nt) trop souvent."
+      "prompt": "Ça arrive trop souvent, <BLANK>."
     },
     {
-      "decoys": "le feu | les meubles gonflables |les oiseaux",
+      "decoys": "le feu | les meubles gonflables | les oiseaux",
       "x": false,
       "id": 53163,
-      "prompt": "Je suis obsédé par <BLANK>!"
+      "prompt": "Mon obsession, c'est <BLANK> !"
     },
     {
-      "decoys": "manger du poivre |charmer un serpent |lutter contre un ours",
+      "decoys": "faire un concours de piments | charmer un serpent | lutter contre un ours",
       "x": false,
       "id": 53162,
-      "prompt": "Je pense que <BLANK> est trop dangereux!"
+      "prompt": "Je trouve beaucoup trop dangereux de <BLANK> !"
     },
     {
-      "decoys": "manger | faire ma feuille d'impot |tirer des lasers",
+      "decoys": "manger | faire ma déclaration d'impôts | tirer des lasers",
       "x": false,
       "id": 53135,
-      "prompt": "Je veux marcher et <BLANK> En même temps!"
+      "prompt": "Je veux marcher et <BLANK> en même temps !"
     },
     {
-      "decoys": "pâtes |lamantin |combinaison",
+      "decoys": "une nouille | un lamantin | une combinaison",
       "x": false,
       "id": 53133,
-      "prompt": "Je ne peux jamais trouver de bon(ne) <BLANK>!"
+      "prompt": "Impossible de trouver <BLANK> comme il faut !"
     },
     {
-      "decoys": "ABS |Personnalité |recette de taco",
+      "decoys": "mes abdos | ma personnalité | ma recette de tacos",
       "x": false,
       "id": 53131,
-      "prompt": "Tout ce que je fais, c'est travailler sur mon/ma <BLANK>!"
+      "prompt": "Je passe ma vie à travailler <BLANK> !"
     },
     {
-      "decoys": "rendez-vous au dentiste | coupe de cheveux terrible | Paquet de loups qui me suivent",
+      "decoys": "rendez-vous chez le dentiste | une coupe affreuse | une meute de loups aux trousses",
       "x": false,
       "id": 53127,
-      "prompt": "Je dois aller au tribunal, mais j'ai un(e) <BLANK>!"
+      "prompt": "On m'attend au tribunal, mais j'ai <BLANK> !"
     },
     {
-      "decoys": "L'océan |ma mère |mon chat",
+      "decoys": "l'océan | ma mère | mon chat",
       "x": false,
       "id": 53124,
-      "prompt": "<BLANK> Est trop froid(e)!"
+      "prompt": "Trop froid ! C'est ce que je dis de <BLANK> !"
     },
     {
-      "decoys": "la poussières |questions de mes enfants |la guerre",
+      "decoys": "des gressins | les questions de mes enfants | la peur",
       "x": false,
       "id": 53123,
-      "prompt": "Je suis fatigué des/de <BLANK> sans fin!"
+      "prompt": "J'en ai marre de voir <BLANK> à n'en plus finir !"
     },
     {
-      "decoys": "oiseau cruel | Nuage de pluie | gars",
+      "decoys": "un oiseau cruel | un nuage de pluie | un sentiment de malheur",
       "x": false,
       "id": 53122,
-      "prompt": "Il y a toujours un <BLANK> à travers ma fenêtre!"
+      "prompt": "Il y a toujours <BLANK> derrière ma fenêtre !"
     },
     {
-      "decoys": "Internet | la joie | de gentilles personnes",
+      "decoys": "Internet | la joie | des gens sympas",
       "x": false,
       "id": 53118,
-      "prompt": "J'ai vraiment besoin d'accéder à <BLANK>!"
+      "prompt": "Il me faut absolument un accès à <BLANK> !"
     },
     {
-      "decoys": "les maths |flash mobbing |le jazz",
+      "decoys": "les maths | les flash mobs | le chant jazz",
       "x": false,
       "id": 53117,
-      "prompt": "J'aimerais en savoir plus sur <BLANK>!"
+      "prompt": "J'aimerais en savoir plus sur <BLANK> !"
     },
     {
-      "decoys": "Dans la matinée |\"Le nain\" |au lieu de m'envoier des sms",
+      "decoys": "le matin | « Pue-du-Bec » | au lieu d'envoyer un SMS",
       "x": false,
       "id": 53116,
-      "prompt": "Je déteste que tout le monde m'appelle <BLANK>!"
+      "prompt": "Je déteste que tout le monde m'appelle <BLANK> !"
     },
     {
-      "decoys": "Bowling |crier le plus fort |football",
+      "decoys": "la pétanque | la chorale | la balle au prisonnier",
       "x": false,
       "id": 53115,
-      "prompt": "Je veux être dans le livre des records de/du <BLANK>"
+      "prompt": "Je veux entrer dans la légende de <BLANK> !"
     },
     {
-      "decoys": "garder mon linge | garder les adolescents loin | garder les sirènes",
+      "decoys": "la nettoyer | éloigner les ados | en chasser les sirènes",
       "x": false,
       "id": 53108,
-      "prompt": "J'aime avoir une piscine mais je déteste <BLANK>!"
+      "prompt": "J'adore avoir une piscine, mais je déteste <BLANK> !"
     },
     {
-      "decoys": "Les abeilles!| les Vampires | des questions existentielles",
+      "decoys": "des abeilles | des vampires | l'angoisse existentielle",
       "x": false,
       "id": 53107,
-      "prompt": "Ma pause déjeuner est toujours interrompue par <BLANK>!"
+      "prompt": "Ma pause déjeuner est toujours interrompue par <BLANK> !"
     },
     {
-      "decoys": "des MIMES |des rennes | des robots",
+      "decoys": "des mimes | des rennes | des robots",
       "x": false,
       "id": 53073,
-      "prompt": "Je m'inquiète de voir <BLANK> dans une ruelle sombre!"
+      "prompt": "J'ai peur de tomber sur <BLANK> dans une ruelle sombre !"
     },
     {
-      "decoys": "des formulaires d'impôt |des velociraptors |voyageurs du temps",
+      "decoys": "des feuilles d'impôts | des vélociraptors | des voyageurs du temps",
       "x": false,
       "id": 53072,
-      "prompt": "J'ai peur de trouver <BLANK> dans mon sous-sol!"
+      "prompt": "J'ai peur de trouver <BLANK> dans mon sous-sol !"
     },
     {
-      "decoys": "me Plagier |de Fumer |de lire fort",
+      "decoys": "plagier | fumer | lire à voix haute",
       "x": false,
       "id": 53069,
-      "prompt": "Mon chat ne cessera pas de <BLANK>!"
+      "prompt": "Mon chat n'arrête pas de <BLANK> !"
     },
     {
-      "decoys": "Vomis | cries sur les enfants |mange toutes les fleurs",
+      "decoys": "vomir | marcher sur les enfants | manger toutes les fleurs",
       "x": false,
       "id": 53067,
-      "prompt": "Je <BLANK> à tous les Mariages!"
+      "prompt": "Aux mariages, je finis toujours par <BLANK> !"
     },
     {
-      "decoys": "bois | mange | combats des monstres",
+      "decoys": "jouer au bowling | manger | combattre des monstres",
       "x": false,
       "id": 53061,
-      "prompt": "J'ai toujours eu faim pendant que je <BLANK>!"
+      "prompt": "J'ai toujours faim quand je suis en train de <BLANK> !"
     },
     {
-      "decoys": "le papier toilette | la nourrityre |de l'essence",
+      "decoys": "le papier toilette | les bonbons | l'essence",
       "x": false,
       "id": 53057,
-      "prompt": "J'aimerais pouvoir réutiliser <BLANK>!"
+      "prompt": "J'aimerais pouvoir réutiliser <BLANK> !"
     },
     {
-      "decoys": "des chariots |échantillons de fromage | trop de sacs",
+      "decoys": "la fureur des caddies | l'odeur des fromages | tous ces sacs",
       "x": false,
       "id": 52983,
-      "prompt": "Je déteste faire du shopping à cause de/des <BLANK>!"
+      "prompt": "Je déteste faire les courses à cause de <BLANK> !"
     },
     {
-      "decoys": "clowns |Dormir |défilés de chat",
+      "decoys": "des clowns | dormir | un défilé de chats",
       "x": false,
       "id": 52981,
-      "prompt": "Je ne peux pas m'empêcher de penser à/aux <BLANK>!"
+      "prompt": "Je n'arrête pas de penser à <BLANK> !"
     },
     {
-      "decoys": "canapés |Membres de la famille |emplois",
+      "decoys": "canapés | membres | travail",
       "x": false,
       "id": 52979,
-      "prompt": "Ma famille a besoin de plus de/d' <BLANK>!"
+      "prompt": "Ma famille a besoin de plus de <BLANK> !"
     },
     {
-      "decoys": "péter |oublier le nom de quelqu'un |oublier mon portefeuille",
+      "decoys": "péter | confondre deux prénoms | perdre son portefeuille",
       "x": false,
       "id": 52977,
-      "prompt": "Rien ne m'embarrasse plus que de <BLANK>!"
+      "prompt": "Rien de plus gênant que de <BLANK> !"
     },
     {
-      "decoys": "Apprendre l'espagnol |jouer avec mon chien |Jongler",
+      "decoys": "apprendre l'espagnol | toiletter mon chien | jongler",
       "x": false,
       "id": 52975,
-      "prompt": "Je veux conduire et <BLANK> en même temps!"
+      "prompt": "Je veux conduire et <BLANK> en même temps !"
     },
     {
-      "decoys": "Trop de chauves-souris dans ma chambre |Crème glacée pour le déjeuner |penser à des nuages",
+      "decoys": "ces chauves-souris dans ma chambre | la glace du déjeuner | mes pensées sur les nuages",
       "x": false,
       "id": 52967,
-      "prompt": "Je ne peux pas dormir à cause de(s) <BLANK>!"
+      "prompt": "Je ne dors plus à cause de <BLANK> !"
     },
     {
-      "decoys": "mon corps |Exterminateurs |ma sœur",
+      "decoys": "mon corps | l'exterminateur | ma soeur",
       "x": false,
       "id": 52960,
-      "prompt": "Je ne fais pas confiance à/aux <BLANK>!"
+      "prompt": "Je me méfie de <BLANK> !"
     },
     {
-      "decoys": "chiots | amis | poils sur mes fesses",
+      "decoys": "chiots | copains | poils aux fesses",
       "x": false,
       "id": 52844,
-      "prompt": "J'ai trop de <BLANK>!"
+      "prompt": "J'ai beaucoup trop de <BLANK> !"
     },
     {
-      "decoys": "des gens sympas | la reine | des médecins mignons",
+      "decoys": "des gens sympas | la reine | de beaux médecins",
       "x": false,
       "id": 52843,
-      "prompt": "J'aimerais pouvoir rencontrer <BLANK>!"
+      "prompt": "J'aimerais pouvoir rencontrer <BLANK> !"
     },
     {
-      "decoys": "un animal de compagnie | une pizza | des cheveux",
+      "decoys": "un animal | une pizza | des cheveux",
       "x": false,
       "id": 52842,
-      "prompt": "J'ai besoin d'obtenir <BLANK> rapidement!"
+      "prompt": "Il me faut <BLANK>, et vite !"
     },
     {
-      "decoys": "Chaussettes anciennes | Insectes morts | Tubes de papier toilette",
+      "decoys": "vieilles chaussettes | cafards morts | rouleaux de PQ vides",
       "x": false,
       "id": 52841,
-      "prompt": "J'ai trop de <BLANK> autour de ma maison!"
+      "prompt": "Chez moi, ça traîne partout : trop de <BLANK> !"
     },
     {
-      "decoys": "de se réveiller | de conduire | camper au travail",
+      "decoys": "se réveiller | prendre la voiture | faire caca au bureau",
       "x": false,
       "id": 52770,
-      "prompt": "La pire partie du travail est <BLANK>!"
+      "prompt": "Le pire, au travail, c'est de <BLANK> !"
     },
     {
-      "decoys": "Guerres nucléaire | abeilles | Lumberjacks",
+      "decoys": "la guerre nucléaire | mes abeilles | mon bûcheron",
       "x": false,
       "id": 52768,
-      "prompt": "Je ne peux pas me détendre à cause de/des <BLANK>!"
+      "prompt": "Je n'arrive pas à me détendre à cause de <BLANK> !"
     },
     {
-      "decoys": "se moucher | faire du surf | lutter contre un ours",
+      "decoys": "voler | surfer | lutter contre un ours",
       "x": false,
       "id": 52766,
-      "prompt": "J'aimerais savoir ce que c'est de <BLANK>!"
+      "prompt": "J'aimerais savoir ce que ça fait de <BLANK> !"
     },
     {
-      "decoys": "disco | embrasser | la lune",
+      "decoys": "disco | bisous | la Lune",
       "x": false,
       "id": 52765,
-      "prompt": "J'en ai marre d'entendre parler de/des/du <BLANK>!"
+      "prompt": "J'en ai marre d'entendre parler de <BLANK> !"
     },
     {
-      "decoys": "les insectes | les serpents | les creepers",
+      "decoys": "les insectes | les serpents | les gens louches",
       "x": false,
       "id": 52764,
-      "prompt": "J'attire toujours <BLANK>!"
+      "prompt": "J'attire toujours <BLANK> !"
     },
     {
-      "decoys": "visage | voiture | fesses de bébé",
+      "decoys": "mon visage | ma voiture | les fesses de bébé",
       "x": false,
       "id": 52762,
-      "prompt": "Je nettoie constamment mon/mes/ma <BLANK>!"
+      "prompt": "Je nettoie constamment <BLANK> !"
     },
     {
-      "decoys": "jouer au basketball | gagner de l'argent | monter un taureau",
+      "decoys": "jouer au basket | gagner de l'argent | faire du rodéo",
       "x": false,
       "id": 52642,
-      "prompt": "J'aimerais <BLANK> Comme un professionnel!"
+      "prompt": "J'aimerais <BLANK> comme les pros !"
     },
     {
-      "decoys": "un roi | un chien | un hobbit",
+      "decoys": "un roi | un chien | un Hobbit",
       "x": false,
       "id": 52640,
-      "prompt": "Je veux vivre comme <BLANK>!"
+      "prompt": "Je veux vivre comme <BLANK> !"
     },
     {
-      "decoys": "des cheveux | un diplome | de l'argent",
+      "decoys": "mes cheveux | mes années de fac | mon euro",
       "x": false,
       "id": 52639,
-      "prompt": "J'aimerais pouvoir obtenir <BLANK>!"
+      "prompt": "J'aimerais tellement retrouver <BLANK> !"
     },
     {
-      "decoys": "les lèvres gercées | l'hibernation | Les gros chandails",
+      "decoys": "les lèvres gercées | l'hibernation | les gros pulls",
       "x": false,
       "id": 52637,
-      "prompt": "La pire partie de l'hiver est/sont <BLANK> !!!"
+      "prompt": "Le pire, en hiver, c'est <BLANK> !!!"
     },
     {
-      "decoys": "Embrasser | faire de la voile | Jongler",
+      "decoys": "s'embrasser | faire du deltaplane | jongler",
       "x": false,
       "id": 52636,
-      "prompt": "Je trouve que <BLANK> est incroyablement dangereux!"
+      "prompt": "Je trouve incroyablement dangereux de <BLANK> !"
     },
     {
       "decoys": "les fantômes | les serpents | les grottes",
       "x": false,
       "id": 52635,
-      "prompt": "Ma plus grande peur est <BLANK>!"
+      "prompt": "Ma plus grande peur, c'est <BLANK> !"
     },
     {
-      "decoys": "de l'argent | de sens de l'humour | de beaux cheveux",
+      "decoys": "argent | sens de l'humour | jolie coiffure",
       "x": false,
       "id": 52633,
-      "prompt": "Il est embarrassant d'être à un date et de ne pas avoir <BLANK>!"
+      "prompt": "C'est gênant d'aller à un rencard sans <BLANK> !"
     },
     {
-      "decoys": "des attaques d'ours | des histoires de fantômes | des grains de torréfaction",
+      "decoys": "ces ours qui attaquent | ces histoires de fantômes | la guimauve grillée",
       "x": false,
       "id": 52624,
-      "prompt": "Je déteste aller au camping à cause de/des <BLANK>!"
+      "prompt": "Je déteste camper à cause de <BLANK> !"
     },
     {
-      "decoys": "ris | mâche avec ma bouche ouverte | récite une poésie",
+      "decoys": "rire | mâcher la bouche ouverte | réciter de la poésie",
       "x": false,
       "id": 52623,
-      "prompt": "Je gêne les gens quand je <BLANK>!"
+      "prompt": "J'agace les gens dès que je commence à <BLANK> !"
     },
     {
-      "decoys": "Mémoire | serpent | Brosse à dents",
+      "decoys": "la mémoire | mon serpent | ma brosse à dents",
       "x": false,
       "id": 52621,
-      "prompt": "Je perd toujours mon/ma <BLANK>!"
+      "prompt": "Je perds toujours <BLANK> !"
     },
     {
-      "decoys": "Comprendre les bébés | courir à 100km/H | voler",
+      "decoys": "comprendre les bébés | courir à 160 km/h | voler",
       "x": false,
       "id": 52619,
-      "prompt": "J'en ai marre de ne pas pouvoir <BLANK>!"
+      "prompt": "J'en ai marre de ne pas pouvoir <BLANK> !"
     },
     {
-      "decoys": "d'utiliser du plastique | de tuer des moustiques | de mâcher avec nos bouches ouvertes",
+      "decoys": "gaspiller du plastique | tuer les moustiques | mâcher la bouche ouverte",
       "x": false,
       "id": 52616,
-      "prompt": "Dans cinq ans, nous allons tous dire \"nous aurions dû arrêter <BLANK>.\""
+      "prompt": "Dans cinq ans, on dira tous : « On aurait dû arrêter de <BLANK>. »"
     },
     {
-      "decoys": "le baseball | la lecture | tondre la cour",
+      "decoys": "le baseball | le ménage | le jardinage",
       "x": false,
       "id": 52615,
-      "prompt": "Il faut qu'il y ait un moyen de rendre <BLANK> moins ennuyeux!"
+      "prompt": "Il doit bien y avoir un moyen de rendre <BLANK> moins ennuyeux !"
     },
     {
-      "decoys": "assister à des réunions | caca tellement | voyager",
+      "decoys": "assister à des réunions | faire autant caca | voyager",
       "x": false,
       "id": 52613,
-      "prompt": "J'aurais moins de travail si je n'avais pas à <BLANK>!"
+      "prompt": "Je travaillerais mieux si je n'avais pas à <BLANK> !"
     },
     {
-      "decoys": "des loups-garous | des mascottes de céréales | des sœurs jumelles",
+      "decoys": "loups-garous | mascottes de céréales | soeurs jumelles",
       "x": false,
       "id": 53900,
-      "prompt": "Mon jardin est infesté par <BLANK>!"
+      "prompt": "Mon jardin est infesté de <BLANK> !"
     },
     {
-      "decoys": "Grill de fer plat |poulpe |plus petit avion",
+      "decoys": "ma plancha en fonte | mon poulpe | mon avion plus petit",
       "x": false,
       "id": 53895,
-      "prompt": "Ils ne me laisseront pas prendre mes/mon/ma <BLANK> sur des avions!"
+      "prompt": "On ne me laisse pas prendre l'avion avec <BLANK> !"
     },
     {
-      "decoys": "les bonbons |Santa Claus |le caviar",
+      "decoys": "le rock des années 90 | le Père Noël | le caviar",
       "x": false,
       "id": 53175,
-      "prompt": "Mes enfants ne vont pas laisser <BLANK> Seul!"
+      "prompt": "Mes enfants ne laissent jamais <BLANK> tranquille !"
     },
     {
-      "decoys": "faire des bougies |investir |comprendre la physique théorique",
+      "decoys": "fabriquer des bougies | investir | comprendre la physique théorique",
       "x": false,
       "id": 52972,
-      "prompt": "Mon bébé a besoin d'apprendre à <BLANK>!"
+      "prompt": "Il faut que mon bébé apprenne à <BLANK> !"
     },
     {
-      "decoys": "Soda | Monster | Sous-vêtements",
+      "decoys": "un soda | un monstre | un slip",
       "x": false,
       "id": 52826,
-      "prompt": "Je veux faire mon propre <BLANK>!"
+      "prompt": "Je veux fabriquer <BLANK> maison !"
     },
     {
-      "decoys": "voler | les Voitures de sport | le caviar",
+      "decoys": "l'avion | les voitures de sport | le caviar",
       "x": false,
       "id": 52825,
-      "prompt": "Pourquoi <BLANK> ne peut pas être moins cher ?!"
+      "prompt": "Pourquoi c'est si cher, <BLANK> ?!"
     },
     {
-      "decoys": "mes pieds malodorants | la longue attente | le prix",
+      "decoys": "mes pieds qui puent | la longue attente | mon billet hors de prix",
       "x": false,
       "id": 52784,
       "prompt": "Je déteste prendre l'avion à cause de <BLANK>."
     },
     {
-      "decoys": "La paresse | mes aisselles | la peur de la sueur",
+      "decoys": "la paresse | l'odeur de mes aisselles | la peur de transpirer",
       "x": false,
       "id": 52763,
-      "prompt": "<BLANK> m'empêche de faire du sport!"
+      "prompt": "Ce qui m'empêche de faire du sport, c'est <BLANK> !"
     },
     {
-      "decoys": "les Maths | Star Wars | Embrasser",
+      "decoys": "la réforme du collège | Star Wars | cette histoire de bisous",
       "x": false,
       "id": 52643,
-      "prompt": "Je trouve que <BLANK> me rend confus."
+      "prompt": "Franchement, je ne comprends rien à <BLANK>."
     },
     {
-      "decoys": "cours des Marathons | combats des zombies | Mange de la glace",
+      "decoys": "courir des marathons | combattre des zombies | manger de la glace",
       "x": false,
       "id": 52625,
-      "prompt": "Je suis toujours fatigué parce que je <BLANK>!"
+      "prompt": "Je manque de sommeil à force de <BLANK> !"
     },
     {
-      "decoys": "du chocolat | une télévision | une perruque",
+      "decoys": "du chocolat | une télé | une perruque",
       "x": false,
       "id": 52830,
-      "prompt": "Je veux toujours avoir <BLANK> Avec moi!"
+      "prompt": "Je veux toujours avoir <BLANK> avec moi !"
     },
     {
-      "decoys": "épinards | sauterelles | herbe",
+      "decoys": "brocolis | sauterelles | gazon",
       "x": false,
       "id": 52865,
-      "prompt": "J'ai besoin de plus de <BLANK> Dans mon régime alimentaire."
+      "prompt": "Il me faut plus de <BLANK> dans mon régime."
     },
     {
-      "decoys": "un combat de chiens |des empreintes digitales |des publicités",
+      "decoys": "des combats de chiens | des traces de doigts | des pubs",
       "x": false,
       "id": 52976,
-      "prompt": "Chaque fois que j'allume la télévision, je vois <BLANK>."
+      "prompt": "Chaque fois que j'allume la télé, je vois <BLANK>."
     },
     {
-      "decoys": "des spaghetti et boulettes de viande |des Billets de tombola |des ballons",
+      "decoys": "des spaghettis bolognaise | des billets de tombola | des ballons",
       "x": false,
       "id": 52978,
       "prompt": "Les gens me demandent toujours <BLANK>."
@@ -845,493 +845,493 @@
       "decoys": "des orphelins | des journaux | des extraterrestres",
       "x": false,
       "id": 53064,
-      "prompt": "<BLANK> fais/font que de frapper à ma porte!"
+      "prompt": "Je trouve sans arrêt <BLANK> sur le pas de ma porte !"
     },
     {
-      "decoys": "Palourdes |ATTENTION |sucettes",
+      "decoys": "palourdes | compliments | sucettes",
       "x": false,
       "id": 53070,
-      "prompt": "Je crains toujours les/le/la <BLANK>!"
+      "prompt": "J'ai toujours une envie folle de <BLANK> !"
     },
     {
-      "decoys": "clés |Noms |nourriture favorite",
+      "decoys": "mes clés | le nom de mes cousins | mon plat préféré",
       "x": false,
       "id": 53159,
-      "prompt": "Je ne peux jamais me souvenir de mon/ma/mes <BLANK>."
+      "prompt": "J'oublie systématiquement <BLANK>."
     },
     {
-      "decoys": "les ogres |mes peurs |mes Amis",
+      "decoys": "les ogres | mes peurs | mes amis bien intentionnés",
       "x": false,
       "id": 53176,
-      "prompt": "Je cours constamment pour fuir <BLANK>."
+      "prompt": "Je passe ma vie à fuir <BLANK>."
     },
     {
-      "decoys": "les personnes riches |les pièges touristiques |les carottes cuites",
+      "decoys": "des gens riches | un piège à touristes | des carottes cuites",
       "x": false,
       "id": 53236,
-      "prompt": "Je trouve que <BLANK> est/sont très désagréable."
+      "prompt": "Je trouve très désagréable d'avoir affaire à <BLANK>."
     },
     {
-      "decoys": "trompettes |oiseaux |clowns riants",
+      "decoys": "renifler | les oiseaux | un clown qui rit",
       "x": false,
       "id": 53275,
-      "prompt": "Je déteste absolument le son de/des <BLANK>."
+      "prompt": "Je déteste vraiment entendre <BLANK>."
     },
     {
-      "decoys": "Mon sénateur |mes fesses |le sous-sol",
+      "decoys": "mon député | mes fesses | le sous-sol",
       "x": false,
       "id": 53277,
-      "prompt": "Je souhaite que <BLANK> soi(en)t plus accessible."
+      "prompt": "J'aimerais pouvoir atteindre <BLANK> plus facilement."
     },
     {
-      "decoys": "Un groupe de journalistes |Brian |Les maths",
+      "decoys": "un groupe de journalistes | Brian | les maths",
       "x": false,
       "id": 53279,
-      "prompt": "<BLANK> me fait/font très peur!"
+      "prompt": "Ce qui me terrifie, c'est <BLANK> !"
     },
     {
-      "decoys": "les Cigarettes |les amandes confites |mon mari en public",
+      "decoys": "la cigarette | les amandes grillées | mon mari en public",
       "x": false,
       "id": 53285,
-      "prompt": "Je suis gêné d'aimer <BLANK>!"
+      "prompt": "J'ai un peu honte d'aimer <BLANK> !"
     },
     {
-      "decoys": "Vole des bonbons |Chasse des espèces en voie de disparition |dépasse la vitesse de la lumière",
+      "decoys": "voler des bonbons | chasser une espèce protégée | griller un feu rouge",
       "x": false,
       "id": 53907,
-      "prompt": "Je continue à être arrêté car je <BLANK>!"
+      "prompt": "Je me fais toujours arrêter pour avoir voulu <BLANK> !"
     },
     {
-      "decoys": "Les années 1940 |mon chien |Dormir jusqu'à midi",
+      "decoys": "les années 40 | mon chien | mes grasses matinées",
       "x": false,
       "id": 53906,
-      "prompt": "<BLANK> me manque(nt) tellement!"
+      "prompt": "Qu'est-ce que je regrette <BLANK> !"
     },
     {
-      "decoys": "chien |cheveux |jumeau maléfique",
+      "decoys": "mon chien | mes poils aux jambes | mon jumeau maléfique",
       "x": false,
       "id": 53834,
-      "prompt": "Mon/mes <BLANK> Continue(nt) de revenir!"
+      "prompt": "Je n'arrive pas à me débarrasser de <BLANK> !"
     },
     {
-      "decoys": "chasser |jouer |plonger",
+      "decoys": "chasser | faire du roller | plonger en eaux profondes",
       "x": false,
       "id": 53827,
-      "prompt": "Je veux <BLANK> avec ma famille!"
+      "prompt": "Je veux <BLANK> en famille !"
     },
     {
-      "decoys": "Dormir |ma sieste| ma lessive",
+      "decoys": "mon sommeil | les tubes du moment | ma lessive",
       "x": false,
       "id": 53905,
-      "prompt": "Je ne peux jamais rattraper <BLANK>!"
+      "prompt": "Je n'arrive jamais à rattraper mon retard sur <BLANK> !"
     },
     {
-      "decoys": "être plus grand |être Beau |venir de la Floride",
+      "decoys": "plus grand | beau | originaire de Floride",
       "x": false,
       "id": 53904,
-      "prompt": "J'aimerais savoir à quoi ça ressemble de <BLANK>."
+      "prompt": "J'aimerais savoir ce que ça fait d'être <BLANK>."
     },
     {
-      "decoys": "un œuf |une coupe de cheveux |une chirurgie",
+      "decoys": "un oeuf | une coupe de cheveux | une opération",
       "x": false,
       "id": 53903,
-      "prompt": "Je déteste attendre plus de cinq minutes pour <BLANK>!"
+      "prompt": "Je déteste attendre plus de cinq minutes pour <BLANK> !"
     },
     {
-      "decoys": "à Hawaii |dans un Espace extérieur |de bonne humeur",
+      "decoys": "à Hawaï | dans l'espace | de bonne humeur",
       "x": false,
       "id": 53902,
-      "prompt": "J'aimerais pouvoir toujours être <BLANK>!"
+      "prompt": "J'aimerais pouvoir être tout le temps <BLANK> !"
     },
     {
-      "decoys": "un corbeau |mes Chaussettes |du fromage",
+      "decoys": "du corbeau | des chaussettes | du fromage blanc",
       "x": false,
       "id": 53901,
-      "prompt": "Je déteste manger <BLANK>!"
+      "prompt": "Je déteste manger <BLANK> !"
     },
     {
-      "decoys": "le hip hop |l'agriculture biologique |Comment fonctionne l'esprit de mon fils",
+      "decoys": "le hip-hop | l'agriculture bio | ce qui se passe dans la tête de mon fils",
       "x": false,
       "id": 53899,
-      "prompt": "Je veux en savoir plus sur <BLANK>!"
+      "prompt": "Je veux en apprendre plus sur <BLANK> !"
     },
     {
-      "decoys": "de spectacles sur les dauphins |de cuisse |de memes drôles",
+      "decoys": "films de dauphins | cuisse | mèmes marrants",
       "x": false,
       "id": 53898,
-      "prompt": "Je veux voir plus <BLANK>!"
+      "prompt": "Je veux voir plus de <BLANK> !"
     },
     {
-      "decoys": "Les Hommes | Les Girafes | Les Bâtiments",
+      "decoys": "un homme | une girafe | un immeuble",
       "x": false,
       "id": 53893,
-      "prompt": "<BLANK> sont trop grands!"
+      "prompt": "C'est beaucoup trop grand, <BLANK> !"
     },
     {
-      "decoys": "j'ai de la fourrure | je suis dans mes vêtements | je suis devant la lumière directe du soleil",
+      "decoys": "de la fourrure | des vêtements | le soleil dans la figure",
       "x": false,
       "id": 53892,
-      "prompt": "Je ne suis pas très beau lorsque <BLANK>!"
+      "prompt": "Je n'ai aucune allure avec <BLANK> !"
     },
     {
-      "decoys": "oreillers |chats |chemises",
+      "decoys": "d'oreiller | de chat | de t-shirt rigolo",
       "x": false,
       "id": 53891,
-      "prompt": "Je n'ai jamais de <BLANK> quand j'en ai besoin!"
+      "prompt": "Je n'ai jamais <BLANK> quand j'en ai besoin !"
     },
     {
-      "decoys": "Mes voisins ennuyeux |un essaim d'abeilles |Le grinch",
+      "decoys": "mes voisins pénibles | un essaim d'abeilles | le Grinch",
       "x": false,
       "id": 53890,
-      "prompt": "Chaque fois que je lance une fête <BLANK> se montre(nt)!"
+      "prompt": "Chaque fois que je fais une fête, je vois débarquer <BLANK> !"
     },
     {
-      "decoys": "l'École |la salle de bain |Mississippi",
+      "decoys": "à l'école | aux toilettes | dans le Mississippi",
       "x": false,
       "id": 53889,
-      "prompt": "Je déteste aller à/dans/au <BLANK>!"
+      "prompt": "Je déteste aller <BLANK> !"
     },
     {
-      "decoys": "Blanchisserie |drones |pandas",
+      "decoys": "la lessive | leurs drones | leurs pandas",
       "x": false,
       "id": 53897,
-      "prompt": "Mes amis sont trop occupés avec leur <BLANK>!"
+      "prompt": "Mes amis n'ont plus de temps pour moi à cause de <BLANK> !"
     },
     {
-      "decoys": "des fantômes |mes problèmes |des inondations torrentielles",
+      "decoys": "des fantômes | mes problèmes | des pluies torrentielles",
       "x": false,
       "id": 53896,
-      "prompt": "Partout où je regarde, je vois <BLANK>!"
+      "prompt": "Partout où je regarde, je vois <BLANK> !"
     },
     {
-      "decoys": "leurs prix élevés |leur caractères effrayants |gens en sueur",
+      "decoys": "leurs prix | leurs mascottes flippantes | tous ces gens en sueur",
       "x": false,
       "id": 53894,
-      "prompt": "Je n'aime pas les parcs d'attractions à cause de/des <BLANK>!"
+      "prompt": "Je n'aime pas les parcs d'attractions à cause de <BLANK> !"
     },
     {
       "decoys": "mes lunettes | un vol pas cher | mes chaussettes",
       "x": false,
       "id": 53887,
-      "prompt": "J'ai du mal à trouver <BLANK>!"
+      "prompt": "J'ai du mal à trouver <BLANK> !"
     },
     {
-      "decoys": "mon art |Les montagnes |avec la vision des rayons X",
+      "decoys": "mon art | les montagnes | aux rayons X",
       "x": false,
       "id": 53886,
-      "prompt": "Je veux que tout le monde voie <BLANK>!"
+      "prompt": "Je veux que tout le monde puisse voir <BLANK> !"
     },
     {
-      "decoys": "Watergate |mes yeux |un tatouage",
+      "decoys": "un scandale | mes yeux | un tatouage",
       "x": false,
       "id": 53885,
-      "prompt": "Je veux couvrir <BLANK>!"
+      "prompt": "Je veux couvrir <BLANK> !"
     },
     {
-      "decoys": "la mort |sur mes taxes |au poker",
+      "decoys": "la mort | mes impôts | des cartes de poker",
       "x": false,
       "id": 53884,
-      "prompt": "J'ai besoin d'un moyen de tromper <BLANK>!"
+      "prompt": "Il me faut un moyen de tricher avec <BLANK> !"
     },
     {
-      "decoys": "avec succès |avec une araignée pendant que je dors | avec ma broche",
+      "decoys": "mon succès | des araignées en dormant | ma salive",
       "x": false,
       "id": 53883,
-      "prompt": "J'ai peur d'étouffer <BLANK>!"
+      "prompt": "J'ai peur de m'étouffer avec <BLANK> !"
     },
     {
-      "decoys": "la guerre |oiseaux |prendre une douche",
+      "decoys": "la guerre | des oiseaux | me doucher",
       "x": false,
       "id": 53882,
-      "prompt": "Je ne veux pas penser à/aux <BLANK> encore!"
+      "prompt": "Je ne veux plus jamais penser à <BLANK> !"
     },
     {
-      "decoys": "Dentifrice |café |la défaite",
+      "decoys": "le dentifrice | le café | la défaite",
       "x": false,
       "id": 53881,
-      "prompt": "Je déteste le goût de/du <BLANK>!"
+      "prompt": "J'ai horreur du goût que me laisse <BLANK> !"
     },
     {
-      "decoys": "de baignade |une invitation pour moi au petit-déjeuner |les toilettes",
+      "decoys": "se laver | m'inviter à déjeuner | tirer la chasse",
       "x": false,
       "id": 53880,
-      "prompt": "Mes collègues ne font jamais <BLANK>!"
+      "prompt": "Mes collègues refusent de <BLANK> !"
     },
     {
-      "decoys": "Elvis |en train de voler mon courrier |caché de la foule",
+      "decoys": "se prendre pour Elvis | voler mon courrier | fuir la mafia",
       "x": false,
       "id": 53879,
-      "prompt": "Je soupçonne que mon voisin est <BLANK>!"
+      "prompt": "Je soupçonne mon voisin de <BLANK> !"
     },
     {
-      "decoys": "miroir |vase inestimable |jointures",
+      "decoys": "mon miroir | un vase hors de prix | mes doigts",
       "x": false,
       "id": 53878,
-      "prompt": "J'ai craqué mon/mes <BLANK>!"
+      "prompt": "Zut, j'ai fait craquer <BLANK> !"
     },
     {
-      "decoys": "pied |Chien de traîneau |monocycle",
+      "decoys": "un pied | un traîneau à chiens | un monocycle",
       "x": false,
       "id": 53877,
-      "prompt": "J'ai besoin d'un plus puissant <BLANK>!"
+      "prompt": "Il me faut <BLANK> avec plus de puissance !"
     },
     {
-      "decoys": "Manger |Chasser des cerfs |fabriquer de bougies",
+      "decoys": "manger | chasser le cerf | fabriquer des bougies",
       "x": false,
       "id": 53876,
-      "prompt": "Je déteste <BLANK>"
+      "prompt": "Je déteste <BLANK> en solitaire !"
     },
     {
-      "decoys": "baiser |Demandez-moi des directions |jeter de la boue",
+      "decoys": "faire de bisous | demander son chemin | jeter de la boue",
       "x": false,
       "id": 53875,
-      "prompt": "Personne ne va plus jamais me <BLANK>"
+      "prompt": "Personne ne veut plus me <BLANK> !"
     },
     {
-      "decoys": "mes cheveux peignés |mon souffle frais |mes chiens dans la cour",
+      "decoys": "mes cheveux coiffés | l'haleine fraîche | le chien dans le jardin",
       "x": false,
       "id": 53874,
-      "prompt": "J'ai du mal à garder <BLANK>!"
+      "prompt": "J'ai du mal à garder <BLANK> !"
     },
     {
-      "decoys": "du sirop |mes secrets |un déchet toxique",
+      "decoys": "du sirop | des secrets | des déchets toxiques",
       "x": false,
       "id": 53873,
-      "prompt": "J'ai répandu <BLANK>, Partout!"
+      "prompt": "J'ai renversé <BLANK>, partout !"
     },
     {
-      "decoys": "Apps |modes |coupes de cheveux",
+      "decoys": "smartphones | mode | coupes de cheveux",
       "x": false,
       "id": 53872,
-      "prompt": "Je veux tous savoir sur les dernier(e)s <BLANK>!"
+      "prompt": "Je veux tout savoir des dernières nouveautés en matière de <BLANK> !"
     },
     {
-      "decoys": "fromage |Caisses volées |bagages émotionnels",
+      "decoys": "fromage | billets volés | bagages émotionnels",
       "x": false,
       "id": 53871,
-      "prompt": "Mes proches ont laissé un tas de <BLANK> Chez moi!"
+      "prompt": "Ma famille a laissé plein de <BLANK> chez moi !"
     },
     {
-      "decoys": "mur |tête |dimension",
+      "decoys": "mon mur | ma tête | ma dimension",
       "x": false,
       "id": 53870,
-      "prompt": "Il y a un trou dans mon/ma <BLANK>!"
+      "prompt": "Il y a un trou dans <BLANK> !"
     },
     {
-      "decoys": "Prendre une douche |parler au téléphone |manger de la saleté",
+      "decoys": "prendre une douche | parler au téléphone | manger de la terre",
       "x": false,
       "id": 53869,
-      "prompt": "Je ne peux pas éviter de <BLANK>!"
+      "prompt": "Je ne peux pas éviter de <BLANK> !"
     },
     {
-      "decoys": "mon rendez-vous avec mon dentiste |la réparation ma voiture |la recherche de mon téléphone",
+      "decoys": "mon rendez-vous chez le dentiste | la réparation de ma voiture | la recherche de mon téléphone",
       "x": false,
       "id": 53868,
-      "prompt": "Je continue à mettre de côté <BLANK>!"
+      "prompt": "Je remets toujours à plus tard <BLANK> !"
     },
     {
-      "decoys": "enfant |maïs |dette",
+      "decoys": "mon ongle de pied | mon maïs | ma dette",
       "x": false,
       "id": 53867,
-      "prompt": "Mon <BLANK> Grandit trop vite!"
+      "prompt": "C'est fou, <BLANK> pousse trop vite !"
     },
     {
-      "decoys": "les fantômes |Pourquoi les gens ne m'aiment pas!|à travers l'océan",
+      "decoys": "les fantômes | pourquoi on ne m'aime pas | l'autre rive de l'océan",
       "x": false,
       "id": 53866,
-      "prompt": "Je ne peux pas voir <BLANK>!"
+      "prompt": "Je ne vois pas <BLANK> !"
     },
     {
-      "decoys": "mon père |mes enfants |ma main",
+      "decoys": "un procès à juger | mes enfants | la main dans le pot de confiture",
       "x": false,
       "id": 53865,
-      "prompt": "Je suis toujours coincé avec <BLANK>!"
+      "prompt": "C'est toujours moi qui me retrouve coincé avec <BLANK> !"
     },
     {
-      "decoys": "mon acteur |des Trucs magiques |ma taille",
+      "decoys": "mes talents d'acteur | des tours de magie | ma taille",
       "x": false,
       "id": 53864,
-      "prompt": "Je veux impressionner les gens avec <BLANK>!"
+      "prompt": "Je veux impressionner les gens avec <BLANK> !"
     },
     {
-      "decoys": "poisson |parapluie | yeux",
+      "decoys": "mon poisson | mon parapluie | mes yeux",
       "x": false,
       "id": 53863,
-      "prompt": "Mon/mes/ma <BLANK> Continue(nt) à se faire mouiller!"
+      "prompt": "Il faut arrêter de mouiller <BLANK> !"
     },
     {
-      "decoys": "la lune |mes rêves |la fin ",
+      "decoys": "la Lune | mes rêves | la fin de LOST",
       "x": false,
       "id": 53862,
-      "prompt": "Je ne peux pas atteindre <BLANK>!"
+      "prompt": "Je n'arrive pas à atteindre <BLANK> !"
     },
     {
-      "decoys": "les Maths de base |que ma petite amie m'ait quitté |où l'Uruguay est",
+      "decoys": "les maths de base | que ma copine est partie | où se trouve l'Uruguay",
       "x": false,
       "id": 53861,
-      "prompt": "J'ai du mal à saisir <BLANK>!"
+      "prompt": "J'ai du mal à saisir <BLANK> !"
     },
     {
-      "decoys": "la Politique |le Crime organisé |un groupe SKA",
+      "decoys": "la politique | le crime organisé | un groupe de ska",
       "x": false,
       "id": 53860,
-      "prompt": "Je veux être impliqué dans <BLANK>"
+      "prompt": "J'aimerais me lancer en douceur dans <BLANK>"
     },
     {
-      "decoys": "être mieux |recycler |arrêter de enlever leurs chaussures dans des avions",
+      "decoys": "être plus gentils | recycler | garder leurs chaussures en avion",
       "x": false,
       "id": 53859,
-      "prompt": "Je souhaite que tout le monde veuille <BLANK>!"
+      "prompt": "Les gens devraient tous <BLANK> !"
     },
     {
-      "decoys": "ma colère |Comme ma vie est terrible |les fantômes",
+      "decoys": "ma colère | la nullité de ma vie | les fantômes",
       "x": false,
       "id": 53858,
-      "prompt": "J'ai besoin d'un moyen de mesurer <BLANK>!"
+      "prompt": "Il me faut un moyen de mesurer <BLANK> !"
     },
     {
-      "decoys": "Elvis |mes cheveux |tous mes ennemis",
+      "decoys": "Elvis | ma coiffure parfaite | tous mes détracteurs",
       "x": false,
       "id": 53857,
       "prompt": "Je veux rendre hommage à <BLANK>."
     },
     {
-      "decoys": "langage grossier |Flatulences |rage au volant",
+      "decoys": "mes gros mots | mes flatulences | ma rage au volant",
       "x": false,
       "id": 53856,
-      "prompt": "J'ai sérieusement besoin de réduire mon/ma/mes <BLANK>!"
+      "prompt": "Il faut vraiment que je réduise <BLANK> !"
     },
     {
-      "decoys": "laissé seul |six pouces plus grand |Beyonce",
+      "decoys": "tranquille | plus grand de 15 cm | Beyoncé",
       "x": false,
       "id": 53855,
-      "prompt": "Tout ce que je veux, c'est être <BLANK>!"
+      "prompt": "Tout ce que je veux, c'est être <BLANK> !"
     },
     {
-      "decoys": "le train |toutes les souris |une balle",
+      "decoys": "le train | toutes les souris | le dernier épisode de ma série",
       "x": false,
       "id": 53854,
-      "prompt": "J'ai besoin d'attraper <BLANK>!"
+      "prompt": "Il faut que j'attrape <BLANK> !"
     },
     {
-      "decoys": "Bigfoot est réel |la preuve est dans le pudding |je suis le meilleur",
+      "decoys": "que Bigfoot existe | qu'il n'y a pas de fumée sans feu | ma valeur au monde entier",
       "x": false,
       "id": 53853,
-      "prompt": "Je veux prouver que <BLANK>!"
+      "prompt": "Je veux prouver <BLANK> !"
     },
     {
-      "decoys": "faire caca | être habillé | manger le petit déjeuner",
+      "decoys": "faire caca | m'habiller | petit-déjeuner",
       "x": false,
       "id": 53852,
-      "prompt": "J'aimerais pouvoir <BLANK> Plus vite!"
+      "prompt": "J'aimerais <BLANK> plus vite !"
     },
     {
-      "decoys": "Douche | Voiture | Chat",
+      "decoys": "ma douche | ma voiture | mon chat",
       "x": false,
       "id": 53851,
-      "prompt": "Je déteste quand mon/ma/mes <BLANK> fait n'importe quoi!"
+      "prompt": "Je déteste l'odeur de <BLANK> !"
     },
     {
-      "decoys": "jouer à ce jeu | manger ces poireaux | me doucher",
+      "decoys": "regarder les infos | me curer le nez | me doucher",
       "x": false,
       "id": 53850,
-      "prompt": "Je vais crier si je dois encore <BLANK> "
+      "prompt": "Je vais hurler si je dois encore <BLANK> !"
     },
     {
-      "decoys": "cris | parle | souris",
+      "decoys": "faire des grimaces | jongler | sourire",
       "x": false,
       "id": 53849,
-      "prompt": "Je suis toujours malheureux parce que je <BLANK> trop!"
+      "prompt": "J'ai des courbatures à force de <BLANK> !"
     },
     {
-      "decoys": "brocolis | embrasser | le caca pour chien",
+      "decoys": "la morve | les bisous | les crottes de chien",
       "x": false,
       "id": 53848,
-      "prompt": "Je suis dégoûté par <BLANK>!"
+      "prompt": "Je suis dégoûté par <BLANK> !"
     },
     {
-      "decoys": "Portez un bikini | faire un dunk | manger une tarte entière",
+      "decoys": "porter un bikini | faire un dunk | manger une tarte entière",
       "x": false,
       "id": 53847,
-      "prompt": "Je suis trop vieux pour <BLANK>!"
+      "prompt": "J'ai largement passé l'âge de <BLANK> !"
     },
     {
-      "decoys": "parle | fais caca | cris",
+      "decoys": "parler | faire caca | révéler des secrets",
       "x": false,
       "id": 53846,
-      "prompt": "Les gens me disent que je <BLANK> Trop!"
+      "prompt": "On me dit d'arrêter de <BLANK> !"
     },
     {
-      "decoys": "manger | crier | pleurer",
+      "decoys": "puer | dire de gros mots | m'enflammer tout seul",
       "x": false,
       "id": 53845,
-      "prompt": "Je ne veux plus <BLANK> "
+      "prompt": "Je ne veux plus <BLANK> !"
     },
     {
-      "decoys": "une coupe de cheveux | une attente dans un ascenseur |l'Opéra",
+      "decoys": "une coupe de cheveux | un trajet en ascenseur | l'opéra",
       "x": false,
       "id": 53844,
-      "prompt": "Je déteste parler pendant <BLANK>!"
+      "prompt": "Je déteste parler pendant <BLANK> !"
     },
     {
-      "decoys": "grosse bouche |chat âgé |moto",
+      "decoys": "ma grande bouche | mon vieux chat | ma moto",
       "x": false,
       "id": 53843,
-      "prompt": "Mon/ma/mes <BLANK> Va me tuer un de ces jours!"
+      "prompt": "Un de ces jours, <BLANK> aura ma peau !"
     },
     {
-      "decoys": "me doucher |entendre la nouvelle |entendre les coqs",
+      "decoys": "me doucher | écouter les infos | entendre les coqs",
       "x": false,
       "id": 53842,
-      "prompt": "Je déteste avoir à <BLANK> Le matin!"
+      "prompt": "Je déteste devoir <BLANK> le matin !"
     },
     {
-      "decoys": "un regard sale |des concombres |tartes",
+      "decoys": "des regards noirs | des concombres | des cours de danse",
       "x": false,
       "id": 53839,
-      "prompt": "Les gens continuent à me donner <BLANK>!"
+      "prompt": "On n'arrête pas de me donner <BLANK> !"
     },
     {
-      "decoys": "bol |laver mes yeux |manger de la soupe",
+      "decoys": "jouer au bowling | se laver les yeux | manger de la soupe",
       "x": false,
       "id": 53837,
-      "prompt": "J'ai besoin de <BLANK>!"
+      "prompt": "Il faudrait que ce soit plus facile de <BLANK> !"
     },
     {
-      "decoys": "Charlie |Un homme bon |une raison d'aller au travail",
+      "decoys": "Charlie | un homme bien | une raison d'aller travailler",
       "x": false,
       "id": 53825,
-      "prompt": "Il devient plus fort et plus difficile de trouver <BLANK>!"
+      "prompt": "C'est de plus en plus dur de trouver <BLANK> !"
     },
     {
-      "decoys": "suis mauvais à mon travail |ne vais pas à mon poste |vole",
+      "decoys": "mal travailler | venir en retard | voler",
       "x": false,
       "id": 53824,
-      "prompt": "J'ai perdu trois emplois parce que je <BLANK>!"
+      "prompt": "J'ai perdu trois boulots à force de <BLANK> !"
     },
     {
-      "decoys": "parler en public |crier |manger un burrito bâclé",
+      "decoys": "en public | en prison | avec un burrito qui coule",
       "x": false,
       "id": 53780,
-      "prompt": "J'aimerais être plus fort à <BLANK>!"
+      "prompt": "J'aimerais être plus à l'aise <BLANK> !"
     },
     {
-      "decoys": "d'orthographier des mots faux |les pommes |de résoudre des mystères",
+      "decoys": "faire des fautes | manger des pommes | résoudre des mystères",
       "x": false,
       "id": 53778,
-      "prompt": "J'essaie d'arrêter <BLANK>!"
+      "prompt": "J'essaie d'arrêter de <BLANK> !"
     },
     {
-      "decoys": "les grands repas |les Jeux de hockey |les Films Godzilla",
+      "decoys": "un gros repas | un match de hockey | un film de Godzilla",
       "x": false,
       "id": 53771,
-      "prompt": "Je suis toujours triste après <BLANK>!"
+      "prompt": "Je suis toujours triste après <BLANK> !"
     },
     {
-      "decoys": "mon Manque d'intérêt |mon odeur bizarre |ma personnalité ennuyeuse",
+      "decoys": "ma flemme | mon odeur bizarre | ma personnalité pénible",
       "x": false,
       "id": 53739,
-      "prompt": "Je n'ai aucune vie sociale à cause de <BLANK>!"
+      "prompt": "Je n'ai aucune vie sociale à cause de <BLANK> !"
     }
   ]
 }

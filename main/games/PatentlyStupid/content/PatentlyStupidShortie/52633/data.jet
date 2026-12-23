@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"argent|sens de l'humour|jolie coiffure","n":"Decoys"},{"t":"S","v":"C'est gênant d'aller à un rencard sans <BLANK> !","n":"PromptText"},{"s":"TOBY: C'est gênant d'aller à un rencard sans ÇA !","t":"A","v":"752735_1","n":"PromptAudio"}]}

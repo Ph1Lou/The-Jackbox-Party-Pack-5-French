@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"Elvis | ma coiffure parfaite | tous mes d\u00e9tracteurs","n":"Decoys"},{"t":"S","v":"Je veux rendre hommage \u00e0 <BLANK>.","n":"PromptText"},{"s":"TOBY: Je veux rendre hommage \u00e0 \u00c7A !","t":"A","v":"767671_1","n":"PromptAudio"}]}

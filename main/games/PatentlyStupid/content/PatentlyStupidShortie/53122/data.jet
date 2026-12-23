@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"un oiseau cruel | un nuage de pluie | un sentiment de malheur","n":"Decoys"},{"t":"S","v":"Il y a toujours <BLANK> derrière ma fenêtre !","n":"PromptText"},{"s":"TOBY: Il y a toujours ÇA derrière ma fenêtre !","t":"A","v":"759030_1","n":"PromptAudio"}]}

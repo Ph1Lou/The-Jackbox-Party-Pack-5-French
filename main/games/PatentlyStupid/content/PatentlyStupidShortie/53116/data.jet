@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"le matin | \u00ab Pue-du-Bec \u00bb | au lieu d'envoyer un SMS","n":"Decoys"},{"t":"S","v":"Je d\u00e9teste que tout le monde m'appelle <BLANK> !","n":"PromptText"},{"s":"TOBY: J'en ai marre qu'on m'appelle COMME \u00c7A !","t":"A","v":"759012_1","n":"PromptAudio"}]}

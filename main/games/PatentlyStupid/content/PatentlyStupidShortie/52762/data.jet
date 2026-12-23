@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"mon visage|ma voiture|les fesses de bébé","n":"Decoys"},{"t":"S","v":"Je nettoie constamment <BLANK> !","n":"PromptText"},{"s":"TOBY: Je nettoie constamment ÇA !","t":"A","v":"754672_1","n":"PromptAudio"}]}

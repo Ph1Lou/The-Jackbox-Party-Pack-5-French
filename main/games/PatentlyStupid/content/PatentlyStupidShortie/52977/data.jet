@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"péter | confondre deux prénoms | perdre son portefeuille","n":"Decoys"},{"t":"S","v":"Rien de plus gênant que de <BLANK> !","n":"PromptText"},{"s":"TOBY: Rien de plus gênant que de faire ÇA !","t":"A","v":"757490_1","n":"PromptAudio"}]}

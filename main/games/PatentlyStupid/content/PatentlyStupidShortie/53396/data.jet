@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"me déshabiller | perdre tous mes cheveux | mourir","n":"Decoys"},{"t":"S","v":"Dès que je parle en public, je me mets à <BLANK>.","n":"PromptText"},{"s":"TOBY: Dès que je parle en public, je me mets à faire ÇA.","t":"A","v":"761875_1","n":"PromptAudio"}]}

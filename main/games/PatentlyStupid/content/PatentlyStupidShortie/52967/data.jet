@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"ces chauves-souris dans ma chambre | la glace du déjeuner | mes pensées sur les nuages","n":"Decoys"},{"t":"S","v":"Je ne dors plus à cause de <BLANK> !","n":"PromptText"},{"s":"TOBY: Je ne dors plus à cause de ÇA !","t":"A","v":"757460_1","n":"PromptAudio"}]}

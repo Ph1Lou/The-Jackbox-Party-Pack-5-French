@@ -7,7 +7,7 @@ Ce repository contient les traductions de la communauté française pour le jeu 
 | Jeu | Textes du jeu | Fichiers internes (images, polices, etc) |  Site internet (https://laboxdejack.fr/) | Doublage | Crédits |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
 | YDKJ Full Stream  | ❌ | ❌ | ❌ | ❌ | |
-| Split The Room  | ✅ | ✅ | ✅ | ❌ | MisterShaokahn | 
+| Split The Room  | ✅ | ✅ | ✅ | ✅ (IA) | MisterShaokahn | 
 | Mad City  | ❌ | ❌ | ❌ | ❌ | |
 | Zeeple Dome  | ❌ | ❌ | ❌ | ❌ | |
 | Patently Stupid | ✅ | ✅ | ✅ | ❌ | [Alexis](https://github.com/AlexisL61) |

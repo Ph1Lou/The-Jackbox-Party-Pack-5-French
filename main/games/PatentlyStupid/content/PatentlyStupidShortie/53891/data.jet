@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"d'oreiller | de chat | de t-shirt rigolo","n":"Decoys"},{"t":"S","v":"Je n'ai jamais <BLANK> quand j'en ai besoin !","n":"PromptText"},{"s":"TOBY: Je n'ai jamais \u00c7A quand j'en ai besoin !","t":"A","v":"767774_1","n":"PromptAudio"}]}

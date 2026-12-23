@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"programmer | d\u00e9couper de la viande | patienter","n":"Decoys"},{"t":"S","v":"Je veux juste <BLANK> toute la journ\u00e9e !","n":"PromptText"},{"s":"TOBY: Je veux faire \u00c7A toute la journ\u00e9e !","t":"A","v":"761479_1","n":"PromptAudio"}]}

@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"une nouille | un lamantin | une combinaison","n":"Decoys"},{"t":"S","v":"Impossible de trouver <BLANK> comme il faut !","n":"PromptText"},{"s":"TOBY: Je n'arrive pas \u00e0 en trouver UN BON !","t":"A","v":"759071_1","n":"PromptAudio"}]}

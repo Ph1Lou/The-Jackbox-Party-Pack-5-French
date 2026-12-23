@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"les maths de base | que ma copine est partie | où se trouve l'Uruguay","n":"Decoys"},{"t":"S","v":"J'ai du mal à saisir <BLANK> !","n":"PromptText"},{"s":"TOBY: J'ai du mal à saisir ÇA !","t":"A","v":"767683_1","n":"PromptAudio"}]}

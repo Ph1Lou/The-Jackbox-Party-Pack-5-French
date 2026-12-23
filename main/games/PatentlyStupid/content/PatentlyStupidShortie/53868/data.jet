@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"mon rendez-vous chez le dentiste | la réparation de ma voiture | la recherche de mon téléphone","n":"Decoys"},{"t":"S","v":"Je remets toujours à plus tard <BLANK> !","n":"PromptText"},{"s":"TOBY: Je remets toujours ÇA à plus tard !","t":"A","v":"767704_1","n":"PromptAudio"}]}

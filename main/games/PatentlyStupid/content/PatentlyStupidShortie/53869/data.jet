@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"prendre une douche | parler au t\u00e9l\u00e9phone | manger de la terre","n":"Decoys"},{"t":"S","v":"Je ne peux pas \u00e9viter de <BLANK> !","n":"PromptText"},{"s":"TOBY: Je ne peux pas \u00e9viter \u00c7A !","t":"A","v":"767707_1","n":"PromptAudio"}]}

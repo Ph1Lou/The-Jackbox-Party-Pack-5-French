@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"mes pieds qui puent|la longue attente|mon billet hors de prix","n":"Decoys"},{"t":"S","v":"Je déteste prendre l'avion à cause de <BLANK>.","n":"PromptText"},{"s":"TOBY: Je déteste prendre l'avion à cause de ÇA.","t":"A","v":"754853_1","n":"PromptAudio"}]}

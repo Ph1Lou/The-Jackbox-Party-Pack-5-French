@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"un tuba | un terrain de foot | un frigo","n":"Decoys"},{"t":"S","v":"Il me faudrait vraiment <BLANK> en plus petit !","n":"PromptText"},{"s":"TOBY: Il me faudrait vraiment ÇA en plus petit !","t":"A","v":"767138_1","n":"PromptAudio"}]}

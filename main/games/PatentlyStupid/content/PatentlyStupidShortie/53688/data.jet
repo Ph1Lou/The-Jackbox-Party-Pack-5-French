@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"ma banque | ma salle \u00e0 manger | mon fan-club","n":"Decoys"},{"t":"S","v":"Il y a beaucoup trop de monde dans <BLANK>.","n":"PromptText"},{"s":"TOBY: Il y a trop de monde L\u00c0-DEDANS !","t":"A","v":"766451_1","n":"PromptAudio"}]}

@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"un homme|une girafe|un immeuble","n":"Decoys"},{"t":"S","v":"C'est beaucoup trop grand, <BLANK> !","n":"PromptText"},{"s":"TOBY: C'est beaucoup trop grand, ÇA !","t":"A","v":"767780_1","n":"PromptAudio"}]}

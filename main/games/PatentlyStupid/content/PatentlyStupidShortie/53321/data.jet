@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"un yaourt trop liquide | l'info en continu | les pieds de ma femme","n":"Decoys"},{"t":"S","v":"Ce qui me dégoûte, c'est <BLANK>.","n":"PromptText"},{"s":"TOBY: Ce qui me dégoûte, c'est ÇA.","t":"A","v":"761166_1","n":"PromptAudio"}]}

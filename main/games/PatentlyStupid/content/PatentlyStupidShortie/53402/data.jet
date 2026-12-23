@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"les ours | les frais de découvert | la grippe","n":"Decoys"},{"t":"S","v":"Il faut que je me défende contre <BLANK> !","n":"PromptText"},{"s":"TOBY: Il faut que je me défende contre ÇA !","t":"A","v":"761895_1","n":"PromptAudio"}]}

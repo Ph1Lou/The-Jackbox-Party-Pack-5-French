@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"du corbeau | des chaussettes | du fromage blanc","n":"Decoys"},{"t":"S","v":"Je déteste manger <BLANK> !","n":"PromptText"},{"s":"TOBY: Je déteste manger ÇA !","t":"A","v":"767804_1","n":"PromptAudio"}]}

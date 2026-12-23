@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"lait chaud|berceuse|oreiller bien ferme","n":"Decoys"},{"t":"S","v":"Je ne peux pas dormir sans <BLANK> !","n":"PromptText"},{"s":"TOBY: Je ne peux pas dormir sans ÇA !","t":"A","v":"761682_1","n":"PromptAudio"}]}

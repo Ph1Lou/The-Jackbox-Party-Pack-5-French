@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"des grottes | mes sentiments pour la glace | la Lune","n":"Decoys"},{"t":"S","v":"J'ai toujours voulu explorer <BLANK> !","n":"PromptText"},{"s":"TOBY: J'ai toujours voulu explorer ÇA !","t":"A","v":"767120_1","n":"PromptAudio"}]}

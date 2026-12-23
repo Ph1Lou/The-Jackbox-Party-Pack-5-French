@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"les Simpson | l'air pur | les bisous","n":"Decoys"},{"t":"S","v":"Je ne prends plus aucun plaisir avec <BLANK> !","n":"PromptText"},{"s":"TOBY: Je ne prends plus aucun plaisir avec ÇA !","t":"A","v":"761607_2","n":"PromptAudio"}]}

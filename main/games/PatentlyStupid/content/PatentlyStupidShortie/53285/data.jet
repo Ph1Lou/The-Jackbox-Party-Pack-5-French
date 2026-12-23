@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"la cigarette | les amandes grillées | mon mari en public","n":"Decoys"},{"t":"S","v":"J'ai un peu honte d'aimer <BLANK> !","n":"PromptText"},{"s":"TOBY: J'ai un peu honte d'aimer ÇA !","t":"A","v":"760670_2","n":"PromptAudio"}]}

@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"ces ours qui attaquent|ces histoires de fantômes|la guimauve grillée","n":"Decoys"},{"t":"S","v":"Je déteste camper à cause de <BLANK> !","n":"PromptText"},{"s":"TOBY: Je déteste camper à cause de ÇA !","t":"A","v":"752586_1","n":"PromptAudio"}]}

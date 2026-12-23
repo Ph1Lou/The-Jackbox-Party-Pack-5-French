@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"se réveiller|prendre la voiture|faire caca au bureau","n":"Decoys"},{"t":"S","v":"Le pire, au travail, c'est de <BLANK> !","n":"PromptText"},{"s":"TOBY: Le pire, au travail, c'est de faire ÇA !","t":"A","v":"754696_1","n":"PromptAudio"}]}

@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"un soda|un monstre|un slip","n":"Decoys"},{"t":"S","v":"Je veux fabriquer <BLANK> maison !","n":"PromptText"},{"s":"TOBY: Je veux fabriquer ÇA maison !","t":"A","v":"755434_1","n":"PromptAudio"}]}

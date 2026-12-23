@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"la mort | mes impôts | des cartes de poker","n":"Decoys"},{"t":"S","v":"Il me faut un moyen de tricher avec <BLANK> !","n":"PromptText"},{"s":"TOBY: Il me faut un moyen de tricher avec ÇA !","t":"A","v":"767752_1","n":"PromptAudio"}]}

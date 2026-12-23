@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"le dentifrice | le caf\u00e9 | la d\u00e9faite","n":"Decoys"},{"t":"S","v":"J'ai horreur du go\u00fbt que me laisse <BLANK> !","n":"PromptText"},{"s":"TOBY: Pouah. J'ai le go\u00fbt de \u00c7A dans la bouche, au secours !","t":"A","v":"767743_1","n":"PromptAudio"}]}

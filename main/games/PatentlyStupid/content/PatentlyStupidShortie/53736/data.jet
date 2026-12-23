@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"mes blagues | mes sous-v\u00eatements | mon identit\u00e9","n":"Decoys"},{"t":"S","v":"J'en ai marre qu'on m'emprunte <BLANK> !","n":"PromptText"},{"s":"TOBY: J'en ai marre qu'on m'emprunte toujours \u00c7A !","t":"A","v":"766910_1","n":"PromptAudio"}]}

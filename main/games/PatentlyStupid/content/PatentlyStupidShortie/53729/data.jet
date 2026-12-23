@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"de banque | d'attitude envers le quinoa | mes pas de danse","n":"Decoys"},{"t":"S","v":"Il faut que je change <BLANK>, et vite !","n":"PromptText"},{"s":"TOBY: Il faut que je change ÇA, et vite !","t":"A","v":"766889_1","n":"PromptAudio"}]}

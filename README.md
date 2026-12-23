@@ -10,7 +10,7 @@ Ce repository contient les traductions de la communauté française pour le jeu 
 | Split The Room  | ✅ | ✅ | ✅ | ✅ (IA) | MisterShaokahn | 
 | Mad City  | ❌ | ❌ | ❌ | ❌ | |
 | Zeeple Dome  | ❌ | ❌ | ❌ | ❌ | |
-| Patently Stupid | ✅ | ✅ | ✅ | ❌ | [Alexis](https://github.com/AlexisL61) |
+| Patently Stupid | ✅ | ✅ | ✅ | ✅ (IA) | [Alexis](https://github.com/AlexisL61) |
 
 ✅ Terminé</br>
 ⚪ Commencé mais non terminé</br>

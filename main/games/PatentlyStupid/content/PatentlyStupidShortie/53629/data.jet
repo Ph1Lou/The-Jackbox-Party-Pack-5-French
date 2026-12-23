@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"mon portefeuille | mon pantalon | comment on mange","n":"Decoys"},{"t":"S","v":"J'oublie toujours <BLANK> quand je voyage !","n":"PromptText"},{"s":"TOBY: J'oublie toujours ÇA quand je voyage !","t":"A","v":"765707_1","n":"PromptAudio"}]}

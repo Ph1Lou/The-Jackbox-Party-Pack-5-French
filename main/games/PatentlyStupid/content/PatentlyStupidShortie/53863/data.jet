@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"mon poisson | mon parapluie | mes yeux","n":"Decoys"},{"t":"S","v":"Il faut arrêter de mouiller <BLANK> !","n":"PromptText"},{"s":"TOBY: Il faut arrêter de mouiller ÇA !","t":"A","v":"767689_1","n":"PromptAudio"}]}

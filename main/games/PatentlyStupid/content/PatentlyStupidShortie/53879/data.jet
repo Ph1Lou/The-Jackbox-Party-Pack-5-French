@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"se prendre pour Elvis | voler mon courrier | fuir la mafia","n":"Decoys"},{"t":"S","v":"Je soupçonne mon voisin de <BLANK> !","n":"PromptText"},{"s":"TOBY: Je soupçonne mon voisin de faire ÇA !","t":"A","v":"767737_1","n":"PromptAudio"}]}

@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"un derrière | un chat | une salle de sport","n":"Decoys"},{"t":"S","v":"Il me faut <BLANK> de grand luxe !","n":"PromptText"},{"s":"TOBY: Il me faut ÇA, version grand luxe !","t":"A","v":"766901_1","n":"PromptAudio"}]}

@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"l'escalier | l'\u00e9chelle sociale | la liste des meilleures ventes","n":"Decoys"},{"t":"S","v":"J'ai du mal \u00e0 grimper en haut de <BLANK> !","n":"PromptText"},{"s":"TOBY: J'ai du mal \u00e0 grimper en haut de \u00c7A !","t":"A","v":"761898_1","n":"PromptAudio"}]}

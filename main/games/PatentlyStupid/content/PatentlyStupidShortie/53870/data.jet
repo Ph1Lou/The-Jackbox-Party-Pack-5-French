@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"mon mur | ma tête | ma dimension","n":"Decoys"},{"t":"S","v":"Il y a un trou dans <BLANK> !","n":"PromptText"},{"s":"TOBY: Il y a un trou dans ÇA !","t":"A","v":"767710_1","n":"PromptAudio"}]}

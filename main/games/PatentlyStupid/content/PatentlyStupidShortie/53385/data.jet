@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"la gêne | la conversation | la tenue à choisir","n":"Decoys"},{"t":"S","v":"Je déteste les rendez-vous amoureux à cause de <BLANK> !","n":"PromptText"},{"s":"TOBY: Je déteste les rendez-vous amoureux à cause de ÇA !","t":"A","v":"761728_1","n":"PromptAudio"}]}

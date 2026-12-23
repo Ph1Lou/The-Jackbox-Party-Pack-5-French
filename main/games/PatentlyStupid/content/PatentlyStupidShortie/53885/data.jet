@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"un scandale | mes yeux | un tatouage","n":"Decoys"},{"t":"S","v":"Je veux couvrir <BLANK> !","n":"PromptText"},{"s":"TOBY: Je veux couvrir ÇA !","t":"A","v":"767755_1","n":"PromptAudio"}]}

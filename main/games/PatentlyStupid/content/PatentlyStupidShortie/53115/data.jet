@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"la pétanque | la chorale | la balle au prisonnier","n":"Decoys"},{"t":"S","v":"Je veux entrer dans la légende de <BLANK> !","n":"PromptText"},{"s":"TOBY: Je veux entrer dans la légende de ÇA !","t":"A","v":"759009_1","n":"PromptAudio"}]}

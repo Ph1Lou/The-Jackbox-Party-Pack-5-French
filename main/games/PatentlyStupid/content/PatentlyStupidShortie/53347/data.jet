@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"faire un doctorat | dormir sur une planche à clous | danser aux mariages","n":"Decoys"},{"t":"S","v":"J'ai peur de commencer à <BLANK> !","n":"PromptText"},{"s":"TOBY: J'ai peur de commencer à faire ÇA !","t":"A","v":"761473_2","n":"PromptAudio"}]}

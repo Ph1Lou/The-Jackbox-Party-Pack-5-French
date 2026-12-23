@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"parler | changer la couche de mon b\u00e9b\u00e9 | regarder un film","n":"Decoys"},{"t":"S","v":"On m'interrompt toujours quand je veux <BLANK> !","n":"PromptText"},{"s":"TOBY: On m'interrompt toujours quand je fais \u00c7A !","t":"A","v":"766904_1","n":"PromptAudio"}]}

@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"comprendre les bébés|courir à 160 km/h|voler","n":"Decoys"},{"t":"S","v":"J'en ai marre de ne pas pouvoir <BLANK> !","n":"PromptText"},{"s":"TOBY: J'en ai marre de ne pas pouvoir faire ÇA !","t":"A","v":"752571_1","n":"PromptAudio"}]}

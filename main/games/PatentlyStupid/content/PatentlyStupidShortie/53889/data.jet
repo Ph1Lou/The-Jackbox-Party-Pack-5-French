@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"\u00e0 l'\u00e9cole | aux toilettes | dans le Mississippi","n":"Decoys"},{"t":"S","v":"Je d\u00e9teste aller <BLANK> !","n":"PromptText"},{"s":"TOBY: Je d\u00e9teste vraiment aller L\u00c0. Mais alors, vraiment !","t":"A","v":"767768_1","n":"PromptAudio"}]}

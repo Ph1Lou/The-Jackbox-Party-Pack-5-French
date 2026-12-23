@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"la paresse|l'odeur de mes aisselles|la peur de transpirer","n":"Decoys"},{"t":"S","v":"Ce qui m'empêche de faire du sport, c'est <BLANK> !","n":"PromptText"},{"s":"TOBY: Ce qui m'empêche de faire du sport, c'est ÇA !","t":"A","v":"754675_1","n":"PromptAudio"}]}

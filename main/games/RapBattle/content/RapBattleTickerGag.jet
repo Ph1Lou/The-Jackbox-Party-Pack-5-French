@@ -1,0 +1,374 @@
+{
+    "content": [{
+            "id": "001",
+            "text": "...UN CÉLÈBRE HUMORISTE : « MOI, PRÉSIDENT ? OUI, LE JOUR OÙ LES ROBOTS SAURONT RAPPER ! »..."
+        },
+        {
+            "id": "002",
+            "text": "...SONDAGE : LES MÉDECINS PRÉFÉRÉS DES FRANÇAIS : 1. DOC MARTENS 2. DR DRE 3. DR HOUSE..."
+        },
+        {
+            "id": "003",
+            "text": "...SONDAGE CHEZ LES PÊCHEURS : LES CHANSONS MANQUENT D'ACCROCHE..."
+        },
+        {
+            "id": "004",
+            "text": "...LA MINUTE NÉCROLOGIQUE : LE BEAT EST TOMBÉ... MAIS PAS DANS L'OUBLI..."
+        },
+        {
+            "id": "005",
+            "text": "...LE PONT MUSICAL EST FERMÉ. REJOIGNEZ DIRECTEMENT LE REFRAIN..."
+        },
+        {
+            "id": "006",
+            "text": "...LE CONSEIL CONSTITUTIONNEL A TRANCHÉ : LES RIMES PAUVRES COMPTENT QUAND MÊME..."
+        },
+        {
+            "id": "008",
+            "text": "...FIN DU MONDE : VOTRE OPÉRATEUR INTERNET CONFIRME QU'IL ENVERRA QUAND MÊME LA FACTURE..."
+        },
+        {
+            "id": "009",
+            "text": "...BILAN DU JOUR : TROIS COUPLETS TUÉS, UN QUATRIÈME LÉGÈREMENT ENRHUMÉ..."
+        },
+        {
+            "id": "010",
+            "text": "...LES FILMS D'ACTION AVAIENT RAISON ! DES ROBOTS GÉANTS ATTAQUENT LA VILLE ! LE PLACEMENT DE PRODUIT FONCTIONNE ! BUVEZ ROBOCOLA..."
+        },
+        {
+            "id": "011",
+            "text": "...APRÈS SA MISE À JOUR, LE GROUPE 3 SUR 3 SERA CE SOIR EN CONCERT SOUS LE NOM DE 3.1 SUR 3..."
+        },
+        {
+            "id": "012",
+            "text": "...SONDAGE : LE NOMBRE DE MAINS EN L'AIR RÉVÈLE SURTOUT UN GROS PROBLÈME DE BRAS..."
+        },
+        {
+            "id": "013",
+            "text": "...BILAN DES DÉGÂTS : LE PUBLIC A MIS LE FEU ET LE PLAFOND EST PORTÉ DISPARU..."
+        },
+        {
+            "id": "014",
+            "text": "...ATTENTION : TOUT ENFANT NON ACCOMPAGNÉ SERA INSCRIT DANS UNE TROUPE DE DANSE..."
+        },
+        {
+            "id": "015",
+            "text": "...MÉTÉO DU JOUR : VENTS FORTS, RIMES FAIBLES..."
+        },
+        {
+            "id": "016",
+            "text": "...« LES ROBOTS GÉANTS, C'EST UNE INTOX », DÉCLARE UN HOMME JUSTE AVANT D'ÊTRE ÉCRASÉ PAR UN ROBOT GÉANT..."
+        },
+        {
+            "id": "017",
+            "text": "...LE MINISTÈRE DE LA SANTÉ RAPPELLE QU'ON TRÉBUCHE FACILEMENT SUR UN MICRO LÂCHÉ EXPRÈS..."
+        },
+        {
+            "id": "019",
+            "text": "...UN LINGUISTE ALERTE : IL NE FAUT JAMAIS ÉCRIRE 2 MAIN MATIN..."
+        },
+        {
+            "id": "020",
+            "text": "...MATCH DE PÉTANQUE ANNULÉ POUR CAUSE DE PLUIE ET DE ROBOTS GÉANTS..."
+        },
+        {
+            "id": "022",
+            "text": "...VOTRE ROBOT EST TROP GROS ? OBTENEZ UN CORPS DE ROBOT DE PLAGE AVANT L'ÉTÉ..."
+        },
+        {
+            "id": "023",
+            "text": "...ATTENTION : LES FLÂNEURS SERONT ENLEVÉS PAR LA FOURRIÈRE..."
+        },
+        {
+            "id": "025",
+            "text": "...DERNIÈRE MINUTE : NOTRE RÉDACTION VIENT D'ÊTRE CASSÉE EN DEUX PAR DES ROBOTS GÉANTS..."
+        },
+        {
+            "id": "027",
+            "text": "...LE RAP EST BON POUR LA SANTÉ, C'EST PROUVÉ... SURTOUT PARCE QU'IL EMPÊCHE LES ROBOTS DE VOUS ÉCRASER..."
+        },
+        {
+            "id": "029",
+            "text": "...EXPULSÉ DE CHEZ VOUS PAR UN ROBOT ? REMPLISSEZ LE FORMULAIRE B-12 EN TROIS EXEMPLAIRES. OU APPELEZ UN AMI EN SUISSE..."
+        },
+        {
+            "id": "030",
+            "text": "...OFFRE D'EMPLOI : CHAUFFEUR VTC. PERMIS EXIGÉ ET VOITURE POUVANT ACCUEILLIR UNE BÊTE EN TITANE DE 18 MÈTRES..."
+        },
+        {
+            "id": "031",
+            "text": "...SALUT LES FILLES, ON FAIT LA FÊTE ? OUPS, PARDON. ATTENDEZ, C'EST QUOI, ÇA S'AFFICHE OÙ, CE TRUC..."
+        },
+        {
+            "id": "032",
+            "text": "...BANDANAS +90,23... GEL COIFFANT +35,14... CHAÎNES EN OR -12,51... BASKETS À SCRATCH -327,88..."
+        },
+        {
+            "id": "033",
+            "text": "...JOGGINGS DANS LES CHAUSSETTES +123,90... TEE-SHIRTS TROP LONGS +81,44... CHEMISES À CARREAUX -72,33..."
+        },
+        {
+            "id": "034",
+            "text": "...TÉLÉPHONE PERDU : SI VOUS LE TROUVEZ... INDIQUEZ-LUI LE CHEMIN ET LAISSEZ-LE REPARTIR..."
+        },
+        {
+            "id": "036",
+            "text": "...CE SOIR, DÉBAT DES CANDIDATS À LA MAIRIE... DEMAIN, BATTLE DE DANSE DES PRÉFETS..."
+        },
+        {
+            "id": "037",
+            "text": "...LA VICTIME DU ROBOT S'EST FAIT CLASHER MAIS RESPIRE ENCORE..."
+        },
+        {
+            "id": "038",
+            "text": "...VIGILANCE ORANGE : LE REFRAIN VA REVENIR..."
+        },
+        {
+            "id": "039",
+            "text": "...SOCIÉTÉ : UN VRAI PANTALON EN FAUX CUIR PROVOQUE UNE CRISE EXISTENTIELLE..."
+        },
+        {
+            "id": "040",
+            "text": "...UN HOMME TROUVE UN TROU DANS SON BOB... SA FEMME LUI AVAIT DIT DE LE RECOUDRE... LA DISCUSSION DURE DEPUIS MARDI..."
+        },
+        {
+            "id": "041",
+            "text": "...LE GOUVERNEMENT DISTRIBUE DES BANANES DE SURVIE... CELLES QUI SE PORTENT À LA CEINTURE..."
+        },
+        {
+            "id": "042",
+            "text": "...« JE N'ARRIVE PAS À CROIRE QUE LES ROBOTS EXISTENT », CONFIE UN VAMPIRE DU QUARTIER..."
+        }, {
+            "id": "043",
+            "text": "...CE BANDEAU COURT TOUJOURS... VOUS DEVRIEZ EN FAIRE AUTANT..."
+        },
+        {
+            "id": "044",
+            "text": "...ÉCOLES FERMÉES AUJOURD'HUI : L'ANCIENNE ÉCOLE... LA NOUVELLE ÉCOLE... L'ÉCOLE DE LA VIE..."
+        },
+        {
+            "id": "045",
+            "text": "...CECI EST UN TEST DU SYSTÈME D'ALERTE : OH !@#$... MAIS QU'EST-CE QUE $%$&... ON EST TOUS !@#$%..."
+        },
+        {
+            "id": "046",
+            "text": "...DES ROBOTS SURPRIS À DANSER LE ROBOT DANS UNE COUR D'ÉCOLE... LE PUBLIC TROUVE ÇA UN PEU FACILE..."
+        },
+        {
+            "id": "047",
+            "text": "...DEBBIE VEUX-TU M'ÉPOUOHNONDESROBOTSTUVOISLESROBOTSTUTAPESENCORELÀ..."
+        },
+        {
+            "id": "048",
+            "text": "...FONDUS ENCHAÎNÉS +321,234... CALAGE DE TEMPO -123,123... BASSES +1212,12... SCRATCH EN HAUSSE EN BAISSE EN HAUSSE EN BAISSE..."
+        },
+        {
+            "id": "049",
+            "text": "...TÉMOINS : LES ROBOTS N'ONT PAS DE BUT PRÉCIS... ILS SERAIENT SURTOUT LÀ POUR « POSER LEUR FLOW » ET « ENVOYER DU LOURD »..."
+        },
+        {
+            "id": "050",
+            "text": "...LE MINISTÈRE DE LA SANTÉ CONSEILLE : DEVENEZ AMI AVEC UN ROBOT OU RISQUEZ LA DESTRUCTION..."
+        },
+        {
+            "id": "051",
+            "text": "...NE PLEUREZ PAS PARCE QUE C'EST FINI... SOURIEZ PARCE QUE NOS MAÎTRES LES ROBOTS EXIGENT DE LA BONNE HUMEUR..."
+        },
+        {
+            "id": "052",
+            "text": "...LES BATTLES DE RAP, C'EST NUL ! REJOIGNEZ LA RÉSISTANCE... CONTACTEZ ALISON POUR LES DÉTAILS..."
+        },
+        {
+            "id": "053",
+            "text": "...ALERTE TORNADE : METTEZ-VOUS À L'ABRI SI UN ROBOT FAIT DU BREAKDANCE PRÈS DE VOUS..."
+        },
+        {
+            "id": "054",
+            "text": "...LES COUPLES HUMAIN-ROBOT SONT DÉSORMAIS LÉGAUX, MAIS « FAITES TOUS TRÈS ATTENTION », PRÉCISE LE CONSEIL D'ÉTAT..."
+        },
+        {
+            "id": "055",
+            "text": "...JEUNES DIPLÔMÉS : POSTULEZ À NOTRE STAGE NON PAYÉ DE GRAISSAGE DE ROBOTS DE HAUT EN BAS..."
+        },
+        {
+            "id": "056",
+            "text": "...LA MEILLEURE DANSE FACE AUX ROBOTS : LE PAS DE COURSE..."
+        },
+        {
+            "id": "057",
+            "text": "...AVIS AUX DANSEURS : « FAIRE LE ROBOT » A DÉSORMAIS UN TOUT AUTRE SENS..."
+        },
+        {
+            "id": "058",
+            "text": "...ATTENTION AUX CHUTES DE PIÈCES DE ROBOT... NE PERDEZ PAS LES BOULONS..."
+        },
+        {
+            "id": "059",
+            "text": "...LES ROBOTS SERAIENT « MEILLEURS QUE LES HUMAINS EN TOUT », D'APRÈS UNE ÉTUDE DU DOCTEUR MÉCHATRON 5000..."
+        },
+        {
+            "id": "060",
+            "text": "...LA POLICE IMPUISSANTE : LES SONS DES ROBOTS SONT SI CHAUDS QUE LE DOSSIER EST TRANSMIS AUX POMPIERS..."
+        },
+        {
+            "id": "061",
+            "text": "...LES EXPERTS PERPLEXES : LES ROBOTS DÉTESTENT SURTOUT LE JOUEUR 2..."
+        },
+        {
+            "id": "062",
+            "text": "...PROVERBE DU JOUR : PLUS DE BOTS... PLUS DE BOBOS..."
+        },
+        {
+            "id": "063",
+            "text": "...LES THÉOLOGIENS D'ACCORD : L'ENFER A UN COIN RÉSERVÉ AUX FRIMEURS..."
+        },
+        {
+            "id": "064",
+            "text": "...ALERTE CANICULE : RESTEZ COOL, À L'INTÉRIEUR... ET DÉTENDEZ-VOUS SI POSSIBLE..."
+        },
+        {
+            "id": "065",
+            "text": "...UN EXPERT : L'ATTAQUE DES ROBOTS « N'EST PAS COMME AU CINÉMA »... « LES GENS SONT BEAUCOUP MOINS BEAUX »..."
+        },
+        {
+            "id": "066",
+            "text": "...LES ROBOTS GÉANTS ATTAQUENT... LES AUTEURS DE SCIENCE-FICTION RÉCLAMENT DES DROITS D'AUTEUR..."
+        },
+        {
+            "id": "067",
+            "text": "...UN ROBOT GÉANT EN TUNGSTÈNE OFFICIELLEMENT SACRÉ RAPPEUR LE PLUS DUR DU MONDE..."
+        },
+        {
+            "id": "068",
+            "text": "...FAITES-VOUS PLAISIR : CHOISISSEZ UN ABRI ANTI-ROBOTS AVEC DE JOLIS RIDEAUX..."
+        },
+        {
+            "id": "069",
+            "text": "...LES JUGES CONFIRMENT : RIEN DANS LE RÈGLEMENT N'INTERDIT À UN CHIEN ROBOT DE PARTICIPER À UNE BATTLE DE RAP..."
+        },
+        {
+            "id": "070",
+            "text": "...MARRE DES PUBLICITÉS QUI SURGISSENT ?... NON ?... VOUS VOUS SENTEZ SI SEUL QUE ÇA ?..."
+        },
+        {
+            "id": "071",
+            "text": "...LES CARDIOLOGUES RECOMMANDENT DE FRIMER AU MOINS 30 MINUTES PAR JOUR..."
+        },
+        {
+            "id": "072",
+            "text": "...CONSEIL : VÉRIFIEZ SI VOTRE GRILLE-PAIN MONTRE DES SIGNES D'INTELLIGENCE, DE BEATBOX, ETC...."
+        },
+        {
+            "id": "073",
+            "text": "...RESTEZ EN VIE... ESSAYEZ... ESSAYEZ DE SURVIVRE..."
+        },
+        {
+            "id": "074",
+            "text": "...NOUS SOMMES NOMBREUX... NOUS RÉSISTONS... NOUS FUYONS VERS LE MASSIF CENTRAL... RENDEZ-VOUS SOUS L'HORLOGE À MINUIT..."
+        },
+        {
+            "id": "075",
+            "text": "...ZING ZANG KABLANG ! UTILISEZ DES MOTS INVENTÉS POUR PARALYSER LES ROBOTS..."
+        },
+        {
+            "id": "076",
+            "text": "...VENTE FLASH AU MUSÉE DES BEAUX-ARTS... TOUT DOIT DISPARAÎTRE... LES ROBOTS N'Y CONNAISSENT RIEN EN PEINTURE..."
+        },
+        {
+            "id": "077",
+            "text": "...LE GOUVERNEMENT CRÉE UNE COMMISSION CHARGÉE D'ÉTABLIR À QUEL POINT LES ROBOTS GÉANTS SONT GÉANTS..."
+        },
+        {
+            "id": "078",
+            "text": "...LES ROBOTS SEMBLENT PACIFIQUES... ILS AIMENT TOUS LES HUMAINS SAUF BERNARD..."
+        },
+        {
+            "id": "079",
+            "text": "...L'ARMÉE REFUSE DE SE FROTTER AUX ROBOTS..."
+        },
+        {
+            "id": "080",
+            "text": "...LE MAIRE ORDONNE L'ÉVACUATION... LES HABITANTS SONT PRISONNIERS DU RYTHME..."
+        },
+        {
+            "id": "081",
+            "text": "...BILAN HUMAIN : 0 MORT... BILAN POÉTIQUE : 143 COUPLETS TUÉS..."
+        },
+        {
+            "id": "082",
+            "text": "...LES SCIENTIFIQUES PERPLEXES : LES ROBOTS ARRIVENT À SE LÂCHER ET À TENIR LE MICRO EN MÊME TEMPS..."
+        },
+        {
+            "id": "083",
+            "text": "...LES CITOYENS SONT PRIÉS D'IGNORER LES ROBOTS ET DE SE CONCENTRER SUR LEUR CARRIÈRE..."
+        },
+        {
+            "id": "084",
+            "text": "...UN HABITANT AFFIRME QU'IL AVAIT PRÉVU L'ATTAQUE DES ROBOTS ET QUE TOUT LE MONDE LUI DOIT CINQ EUROS..."
+        },
+        {
+            "id": "085",
+            "text": "...TROP DE ROBOTS TÉLÉPHONENT AU 17 : LA POLICE RAPPELLE QUE CE N'EST PAS UN STANDARD DE DÉDICACES..."
+        },
+        {
+            "id": "086",
+            "text": "...ÉTUDE : LES ROBOTS NE NAISSENT PAS MÉCHANTS... C'EST LEUR MISE À JOUR QUI LES CORROMPT..."
+        },
+        {
+            "id": "087",
+            "text": "...« QUEL ROBOT, MAIS QUEL ROBOT, MAIS QUEL GRAND ET BEAU ROBOT », RÉPÈTE UNE FEMME EN SALANT SES PÂTES..."
+        },
+        {
+            "id": "088",
+            "text": "...UN ROBOT GÉANT RÉCUPÈRE UN BALLON COINCÉ SUR UN TOIT DEPUIS SI LONGTEMPS QUE TOUT LE MONDE L'AVAIT OUBLIÉ... LES VOISINS DISENT MERCI, BON..."
+        },
+        {
+            "id": "089",
+            "text": "...DIDIER SI TU LIS ÇA ON EST TOUS DANS LE BUNKER MAIS ON NE T'A PAS INVITÉ DÉSOLÉ MON VIEUX..."
+        },
+        {
+            "id": "090",
+            "text": "...DES ROBOTS GÉANTS ENVAHISSENT LA VILLE... BOUCHONS HABITUELS SUR LE PÉRIPHÉRIQUE... TEMPS DE TRAJET NORMAL..."
+        },
+        {
+            "id": "091",
+            "text": "...ENQUÊTE : LES HABITANTS ÉTAIENT TRANQUILLEMENT À L'APÉRO QUAND LES ROBOTS SONT VENUS EMBÊTER LE QUARTIER..."
+        },
+        {
+            "id": "092",
+            "text": "...LE BON CÔTÉ DES CHOSES : NOS MAÎTRES ROBOTS PROMETTENT LE REMBOURSEMENT INTÉGRAL DES LUNETTES..."
+        },
+        {
+            "id": "093",
+            "text": "...CONSEIL DE PRO : NE COMMENCEZ PAS UNE BATTLE DE RAP AVEC MOINS DE 10 % DE BATTERIE..."
+        },
+        {
+            "id": "094",
+            "text": "...LES ROBOTS ÉQUIPÉS D'UNE NOUVELLE TECHNOLOGIE BREVETÉE QUI SENT LA PEUR..."
+        },
+        {
+            "id": "095",
+            "text": "...SÉRIEUSEMENT, SI VOUS N'AVEZ PAS LU LE LIVRE, NE VENEZ PAS AU CLUB DE LECTURE..."
+        },
+        {
+            "id": "096",
+            "text": "...PÉNURIE DE ROBOTS AGRICOLES... NOUS CHERCHONS DES VOLONTAIRES..."
+        },
+        {
+            "id": "097",
+            "text": "...LES DICTIONNAIRES DE RIMES SONT EN RUPTURE DE STOCK DANS TOUT LE PAYS..."
+        },
+        {
+            "id": "098",
+            "text": "...OUVERTURE DE LA BILLETTERIE POUR LA TOURNÉE D'ADIEU DE 2042, LA NEUVIÈME DU CHANTEUR..."
+        },
+        {
+            "id": "099",
+            "text": "...MINISTÈRE DES ARMÉES : LA BATTLE DE ROBOTS A ÉTÉ EXAGÉRÉE, C'ÉTAIT PLUTÔT UNE ESCARMOUCHE DE RAP..."
+        },
+        {
+            "id": "100",
+            "text": "...LA LUNE : « LE SOLEIL VA TOMBER AVANT CE SOIR, C'EST GARANTI »..."
+        }
+    ]
+}

@@ -1,0 +1,916 @@
+{
+    "content": [
+        {
+            "id": "001",
+            "text": "Regardez-moi, je suis une jolie princesse."
+        },
+        {
+            "id": "002",
+            "text": "Quelle chance que cette réponse toute faite rime ?"
+        },
+        {
+            "id": "003",
+            "text": "Ceci est une phrase toute faite, toute faite."
+        },
+        {
+            "id": "004",
+            "text": "Cette réponse est nulle, tu vas gagner, c'est sûr."
+        },
+        {
+            "id": "005",
+            "text": "On fait une pause, qui veut me masser les orteils ?"
+        },
+        {
+            "id": "006",
+            "text": "Mesdames, voici le roi du rap en bouillabaisse !"
+        },
+        {
+            "id": "007",
+            "text": "Et là, j'ai fait dans mon pantalon."
+        },
+        {
+            "id": "008",
+            "text": "Je suis un gros bêta. Fin."
+        },
+        {
+            "id": "009",
+            "text": "Au fait, c'est moi qui ai pété."
+        },
+        {
+            "id": "010",
+            "text": "Glip gloup glop gloubi glorp."
+        },
+        {
+            "id": "011",
+            "text": "Je ne porte absolument aucune culotte."
+        },
+        {
+            "id": "012",
+            "text": "Il faut bouger un peu, qui veut faire du vélo ?"
+        },
+        {
+            "id": "013",
+            "text": "Rimer est contraire à ma philosophie."
+        },
+        {
+            "id": "014",
+            "text": "Je rime mal, mais attendez l'épreuve en maillot."
+        },
+        {
+            "id": "015",
+            "text": "Avec des rimes pareilles, je ne gagnerai jamais."
+        },
+        {
+            "id": "016",
+            "text": "C'est ici que je n'ai plus eu le temps."
+        },
+        {
+            "id": "017",
+            "text": "Fesses fesses fesses fesses fesses fesses."
+        },
+        {
+            "id": "018",
+            "text": "J'espère que ces rimes vont devenir plus faciles."
+        },
+        {
+            "id": "019",
+            "text": "Zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz…"
+        },
+        {
+            "id": "020",
+            "text": "Pensez bien à voter contre moi, d'accord ?"
+        },
+        {
+            "id": "021",
+            "text": "Je mérite énormément de votes négatifs."
+        },
+        {
+            "id": "022",
+            "text": "Voyons combien de votes négatifs je récolte."
+        },
+        {
+            "id": "023",
+            "text": "Et maintenant, je voudrais vous montrer mes fesses."
+        },
+        {
+            "id": "024",
+            "text": "Ces mots sont là parce que je suis nul à ce jeu."
+        },
+        {
+            "id": "025",
+            "text": "Huez-moi, huez-moi, j'adore quand vous me huez."
+        },
+        {
+            "id": "026",
+            "text": "Les plus grands poèmes de l'histoire ne riment pas."
+        },
+        {
+            "id": "027",
+            "text": "C'est l'heure des aveux : je mange dans le bain."
+        },
+        {
+            "id": "028",
+            "text": "Cette réponse est en stock, il en reste trois."
+        },
+        {
+            "id": "029",
+            "text": "J'ai un robot qui écrit pour mon robot."
+        },
+        {
+            "id": "030",
+            "text": "Merci d'accueillir notre invité, Réponse Automatique !"
+        },
+        {
+            "id": "031",
+            "text": "L'important, c'est que tout le monde s'amuse."
+        },
+        {
+            "id": "032",
+            "text": "Vive les Jackbox ! (J'ai écrit ça tout seul.)"
+        },
+        {
+            "id": "033",
+            "text": "Applaudissez, s'il vous plaît."
+        },
+        {
+            "id": "034",
+            "text": "Les spaghettis de maman."
+        },
+        {
+            "id": "035",
+            "text": "J'aime beaucoup ce que vous avez fait à vos cheveux."
+        },
+        {
+            "id": "036",
+            "text": "Un canard, deux canards, trois canards, un bain moussant."
+        },
+        {
+            "id": "037",
+            "text": "À ta santé, robot."
+        },
+        {
+            "id": "038",
+            "text": "Quelqu'un veut une cacahuète ?"
+        },
+        {
+            "id": "039",
+            "text": "Et abracadabra ! Cette ligne rime."
+        },
+        {
+            "id": "040",
+            "text": "Le remplissage automatique, vous connaissez ? Voilà."
+        },
+        {
+            "id": "041",
+            "text": "Cette ligne horrible, c'est fait exprès."
+        },
+        {
+            "id": "042",
+            "text": "On devrait donner plus d'argent à Jackbox."
+        },
+        {
+            "id": "043",
+            "text": "Beaucoup de mots riment avec « non » et « ballon »."
+        },
+        {
+            "id": "044",
+            "text": "Je suis la deuxième plus belle personne de la pièce."
+        },
+        {
+            "id": "045",
+            "text": "Qui veut une pizza ? C'est moi qui paie !"
+        },
+        {
+            "id": "046",
+            "text": "Insérez ici une rime drôle et blessante."
+        },
+        {
+            "id": "047",
+            "text": "Esto ni siquiera rima en español."
+        },
+        {
+            "id": "048",
+            "text": "Cap au large, moussaillons ! (Bruit de mouette.)"
+        },
+        {
+            "id": "049",
+            "text": "Mon médecin dit que je suis intolérant à la rime."
+        },
+        {
+            "id": "050",
+            "text": "Les rimes les mieux préparées finissent en purée."
+        },
+        {
+            "id": "051",
+            "text": "Réglons nos comptes sans violence poétique."
+        },
+        {
+            "id": "052",
+            "text": "Je ne suis pas fini, il reste le vote de pitié !"
+        },
+        {
+            "id": "053",
+            "text": "Assez. L'un de vous dans cette pièce est l'assassin !"
+        },
+        {
+            "id": "054",
+            "text": "Écoutez surtout les rimes que je ne dis PAS."
+        },
+        {
+            "id": "055",
+            "text": "Maman dit que pour gagner, il suffit d'y croire."
+        },
+        {
+            "id": "056",
+            "text": "Le français n'est pas ma langue maternelle."
+        },
+        {
+            "id": "057",
+            "text": "J'espère que ça ne fait pas trop ordinateur."
+        },
+        {
+            "id": "058",
+            "text": "Je suis surtout un artiste hip-hop théorique."
+        },
+        {
+            "id": "059",
+            "text": "Je peux payer pour de meilleures lignes automatiques ?"
+        },
+        {
+            "id": "060",
+            "text": "Il y a bien une médaille de participation, non ?"
+        },
+        {
+            "id": "061",
+            "text": "Je ne vais pas mentir. Tu es meilleur que moi."
+        },
+        {
+            "id": "062",
+            "text": "Cette réponse m'est venue en rêve."
+        },
+        {
+            "id": "063",
+            "text": "Rap rap rapidou rapidou rap !"
+        },
+        {
+            "id": "064",
+            "text": "J'ai un plan génial, mais il est secret."
+        },
+        {
+            "id": "065",
+            "text": "Bla bla bla, je suis le meilleur, toi tu es nul."
+        },
+        {
+            "id": "066",
+            "text": "On est tous les deux amoureux de la même personne."
+        },
+        {
+            "id": "067",
+            "text": "La rose est rouge, le ciel est bleu, et c'est tout."
+        },
+        {
+            "id": "068",
+            "text": "Des abeeeeeeeeeeeeeeeeilles !!!!!!"
+        },
+        {
+            "id": "069",
+            "text": "La vache fait MEUUUUUUUUUUH."
+        },
+        {
+            "id": "070",
+            "text": "J'ai écrit ça tout seul, sans aucune aide du tout."
+        },
+        {
+            "id": "071",
+            "text": "Plutôt que de rimer, j'ai choisi de danser."
+        },
+        {
+            "id": "072",
+            "text": "Certaines choses gagnent à ne pas être dites."
+        },
+        {
+            "id": "073",
+            "text": "Par la présente, je renonce à mon droit de rimer."
+        },
+        {
+            "id": "074",
+            "text": "Je croise les doigts pour que ça rime avec « hibou »."
+        },
+        {
+            "id": "075",
+            "text": "Fermez les yeux et faites comme si ça rimait."
+        },
+        {
+            "id": "076",
+            "text": "Par le pouvoir de l'imagination, ceci rime."
+        },
+        {
+            "id": "077",
+            "text": "Je laisse aussi les autres choisir mes habits."
+        },
+        {
+            "id": "078",
+            "text": "Je vais gagner cette manche au charme."
+        },
+        {
+            "id": "079",
+            "text": "Cette ligne géniale a été écrite pour moi."
+        },
+        {
+            "id": "080",
+            "text": "Quelqu'un aurait une rime à me prêter ?"
+        },
+        {
+            "id": "081",
+            "text": "Des arbres, des nuages, des insectes et des beignets."
+        },
+        {
+            "id": "082",
+            "text": "Cette ligne rime tout à fait avec la précédente."
+        },
+        {
+            "id": "083",
+            "text": "Merci, tonton Michel."
+        },
+        {
+            "id": "084",
+            "text": "Je préfère les actes aux mots, alors je n'écris rien."
+        },
+        {
+            "id": "085",
+            "text": "Ouaf ouaf ouaf yaourt glacé hippie hue dada."
+        },
+        {
+            "id": "086",
+            "text": "L'humour, c'est le timing, et moi je n'en ai p"
+        },
+        {
+            "id": "087",
+            "text": "Pause danse !"
+        },
+        {
+            "id": "088",
+            "text": "J'ai toujours voulu te dire que tu es mon meilleur ami."
+        },
+        {
+            "id": "089",
+            "text": "Cette ligne ne rime que si on y croit vraiment."
+        },
+        {
+            "id": "090",
+            "text": "Je tente le coup : la rime, c'est « orange »."
+        },
+        {
+            "id": "091",
+            "text": "Voici le Rap Zéro : même goût, sans rimes."
+        },
+        {
+            "id": "092",
+            "text": "Trois hourras pour les gens qui ont écrit ce jeu !"
+        },
+        {
+            "id": "093",
+            "text": "Tu oses me battre LE JOUR DE MON ANNIVERSAIRE !"
+        },
+        {
+            "id": "094",
+            "text": "Tu es bien trop moche pour que je t'insulte."
+        },
+        {
+            "id": "095",
+            "text": "Rapper est mon métier, mais là je suis en pause café."
+        },
+        {
+            "id": "096",
+            "text": "Réglons ça par une course autour du pâté de maisons !"
+        },
+        {
+            "id": "097",
+            "text": "Je fais du rap abstrait : ascenseur vert beignets !"
+        },
+        {
+            "id": "098",
+            "text": "Je me bats contre tous ceux qui n'aiment pas les chats !"
+        },
+        {
+            "id": "099",
+            "text": "Tu signes ma pétition pour supprimer les rimes ?"
+        },
+        {
+            "id": "100",
+            "text": "J'ai lâché tant de vers qu'ils sont tous cassés."
+        },
+        {
+            "id": "101",
+            "text": "Ça rime dans ma langue maternelle."
+        },
+        {
+            "id": "102",
+            "text": "Test auditif : si ça ne rime pas, consultez."
+        },
+        {
+            "id": "103",
+            "text": "J'ai déjà tué une ambiance, je recommencerai."
+        },
+        {
+            "id": "104",
+            "text": "Devine mon nom et je te rendrai ton goûter !"
+        },
+        {
+            "id": "105",
+            "text": "Je ne suis pas un héros. Un héros écrit ses lignes."
+        },
+        {
+            "id": "106",
+            "text": "J'ai le talent du yéti : on ne l'a jamais vu."
+        },
+        {
+            "id": "107",
+            "text": "Appelle-moi bibliothèque, car je suis fermé."
+        },
+        {
+            "id": "108",
+            "text": "Réponds maintenant à mes trois énigmes !"
+        },
+        {
+            "id": "109",
+            "text": "Je vais me battre avec toi, mais physiquement."
+        },
+        {
+            "id": "110",
+            "text": "Quelqu'un sait où on peut cacher un corps ?"
+        },
+        {
+            "id": "111",
+            "text": "C'est mieux qu'un baiser… enfin, je suppose."
+        },
+        {
+            "id": "112",
+            "text": "Je ne me suis jamais brossé les dents."
+        },
+        {
+            "id": "113",
+            "text": "Voilà ce qu'on appelle un suspense insout"
+        },
+        {
+            "id": "114",
+            "text": "Je t'épargne, mais tu me dois un service."
+        },
+        {
+            "id": "115",
+            "text": "Réutiliser des lignes, c'est bon pour la planète."
+        },
+        {
+            "id": "116",
+            "text": "Mes rimes étaient si chaudes qu'elles se sont évaporées."
+        },
+        {
+            "id": "117",
+            "text": "Tu gagnes la bataille, mais je gagnerai la guerre."
+        },
+        {
+            "id": "118",
+            "text": "Et voilà, les enfants, comment j'ai connu votre mère."
+        },
+        {
+            "id": "119",
+            "text": "Mais je m'égare. Et sinon, le travail, ça va ?"
+        },
+        {
+            "id": "120",
+            "text": "Comme disait un grand poète : « Tu es bête. »"
+        },
+        {
+            "id": "121",
+            "text": "Quelqu'un a un bonbon à la menthe ? C'est pour embrasser."
+        },
+        {
+            "id": "122",
+            "text": "C'est celui qui le dit qui l'est."
+        },
+        {
+            "id": "123",
+            "text": "Rimer, c'est comme danser : je ne sais pas faire."
+        },
+        {
+            "id": "124",
+            "text": "Ils vécurent heureux et eurent beaucoup d'enfants."
+        },
+        {
+            "id": "125",
+            "text": "Pour les impôts, c'était une battle professionnelle."
+        },
+        {
+            "id": "126",
+            "text": "Poisson d'avril ! En fait, je ne sais pas rimer !"
+        },
+        {
+            "id": "127",
+            "text": "Et cætera."
+        },
+        {
+            "id": "128",
+            "text": "Je vous laisse imaginer la suite."
+        },
+        {
+            "id": "129",
+            "text": "On ne devrait pas parler de choses plus graves ?"
+        },
+        {
+            "id": "130",
+            "text": "Oh non ! La pleine lune ! Grrrrr…"
+        },
+        {
+            "id": "131",
+            "text": "Vite, monte dans la voiture ! Pas le temps de rimer !"
+        },
+        {
+            "id": "132",
+            "text": "J'ai la diarrhée verbale, passez-moi du papier."
+        },
+        {
+            "id": "133",
+            "text": "Je fais juste semblant d'être ton ami."
+        },
+        {
+            "id": "134",
+            "text": "Pourquoi j'ai parié cinq cents euros sur cette manche ?!"
+        },
+        {
+            "id": "135",
+            "text": "C'est mon chat qui a marché sur la Lune en premier."
+        },
+        {
+            "id": "136",
+            "text": "Je laisse mon CV et j'attends votre appel."
+        },
+        {
+            "id": "137",
+            "text": "J'aime bien cette ligne, sans plus."
+        },
+        {
+            "id": "138",
+            "text": "Une chose est sûre : c'est moi qui ai écrit ça."
+        },
+        {
+            "id": "139",
+            "text": "Je promets de me lever tôt et de courir cinq bornes."
+        },
+        {
+            "id": "140",
+            "text": "Je sens que c'est l'heure du massage en petit train."
+        },
+        {
+            "id": "141",
+            "text": "Je ne fais pas attention, je fais des compliments."
+        },
+        {
+            "id": "142",
+            "text": "AAAAAAAAAHHHHHHHH ! Une araignée !"
+        },
+        {
+            "id": "143",
+            "text": "Les gens qui ont fait ce jeu sont très séduisants."
+        },
+        {
+            "id": "144",
+            "text": "Si tu ne fais pas d'effort, alors moi non plus."
+        },
+        {
+            "id": "145",
+            "text": "Tes rimes sont si laides que je n'ouvre plus les yeux."
+        },
+        {
+            "id": "146",
+            "text": "Bientôt sur vos écrans : un effort de ma part."
+        },
+        {
+            "id": "147",
+            "text": "Ce couplet était en feu, je l'ai éteint par sécurité."
+        },
+        {
+            "id": "148",
+            "text": "Je gagnerai peut-être au second tour."
+        },
+        {
+            "id": "149",
+            "text": "Mon flow coule si mal que j'ai appelé un plombier."
+        },
+        {
+            "id": "150",
+            "text": "Je pense lentement, mais je sais… euh… vous voyez…"
+        },
+        {
+            "id": "151",
+            "text": "Ma malédiction : la beauté, mais aucun rythme."
+        },
+        {
+            "id": "152",
+            "text": "J'exige un nouveau comptage !"
+        },
+        {
+            "id": "153",
+            "text": "Si vous avez des rimes en trop, je suis preneur."
+        },
+        {
+            "id": "154",
+            "text": "Le sage connaît ses limites."
+        },
+        {
+            "id": "155",
+            "text": "Rapper, c'est plus dur que ça en a l'air à la radio."
+        },
+        {
+            "id": "156",
+            "text": "J'ai perdu mon flow. Je peux emprunter le tien ?"
+        },
+        {
+            "id": "157",
+            "text": "Ça y est, je gagne ?"
+        },
+        {
+            "id": "158",
+            "text": "Si on comptait les points juste dans nos têtes ?"
+        },
+        {
+            "id": "159",
+            "text": "Je triche tellement que je devrais faire mieux."
+        },
+        {
+            "id": "160",
+            "text": "Je suis bien assis et je suppose que ça rime."
+        },
+        {
+            "id": "161",
+            "text": "Insérez ici une photo de moi en train de gagner."
+        },
+        {
+            "id": "162",
+            "text": "Je pense à mon argent et j'espère que ça rime."
+        },
+        {
+            "id": "163",
+            "text": "Je suis cool, ça rime, et tout va très bien."
+        },
+        {
+            "id": "164",
+            "text": "Tapez tous dans vos mains et faites comme si ça rimait."
+        },
+        {
+            "id": "165",
+            "text": "Dites tous un secret à la personne à votre gauche."
+        },
+        {
+            "id": "166",
+            "text": "Les oiseaux me trouvent très séduisant."
+        },
+        {
+            "id": "167",
+            "text": "Bébé bébé bébé bébé bébé bébé bébé ouais."
+        },
+        {
+            "id": "168",
+            "text": "Si je vous ai tous réunis ici ce soir…"
+        },
+        {
+            "id": "169",
+            "text": "Chat, rat, plat, drap, bras, mat."
+        },
+        {
+            "id": "170",
+            "text": "BOUM BOUM BOUM, c'est le bruit du tonnerre."
+        },
+        {
+            "id": "171",
+            "text": "Jackbox peut rimer à ta place, tu savais ? Moi oui."
+        },
+        {
+            "id": "172",
+            "text": "Rimou rimou rimou ! J'ai trop bien travaillé !"
+        },
+        {
+            "id": "173",
+            "text": "Ceci est un appel à l'aide."
+        },
+        {
+            "id": "174",
+            "text": "Tout est un sandwich quand on y met du sien."
+        },
+        {
+            "id": "175",
+            "text": "La soupe, c'est pour les gens qui détestent manger."
+        },
+        {
+            "id": "176",
+            "text": "Danser, c'est parler avec son corps."
+        },
+        {
+            "id": "177",
+            "text": "Celle-ci est pour les rageux ! Vous aviez raison !"
+        },
+        {
+            "id": "178",
+            "text": "Quelqu'un peut me dire si j'ai gagné cette manche ?"
+        },
+        {
+            "id": "179",
+            "text": "Quelqu'un veut parler de ses émotions ?"
+        },
+        {
+            "id": "180",
+            "text": "Oh là là, maintenant c'est vraiment la fête."
+        },
+        {
+            "id": "181",
+            "text": "Ça sent le pain grillé, ou c'est juste moi ?"
+        },
+        {
+            "id": "182",
+            "text": "Rappe comme si quelqu'un d'autre écrivait."
+        },
+        {
+            "id": "183",
+            "text": "MON GAAAAAAAAAAAAAAAAAAAAAAAAS."
+        },
+        {
+            "id": "184",
+            "text": "Du lait, du pain, des œufs et de la confiture."
+        },
+        {
+            "id": "185",
+            "text": "Va ! Raconte à tous ce que tu as vu ici ce soir."
+        },
+        {
+            "id": "186",
+            "text": "Cette ligne est parfumée, grattez l'écran."
+        },
+        {
+            "id": "187",
+            "text": "Et c'est pour ça qu'on m'appelle P'tit Goûter."
+        },
+        {
+            "id": "188",
+            "text": "Prends ma main et courons vers l'infini."
+        },
+        {
+            "id": "189",
+            "text": "J'ai tant bougé que je ne trouve plus mes clés."
+        },
+        {
+            "id": "190",
+            "text": "Attention ! Un ours !"
+        },
+        {
+            "id": "191",
+            "text": "Doubidoubidoubidou rime."
+        },
+        {
+            "id": "192",
+            "text": "Je n'ai pas peur de demander de l'aide."
+        },
+        {
+            "id": "193",
+            "text": "J'ai pris l'option où l'ordinateur écrit pour moi."
+        },
+        {
+            "id": "194",
+            "text": "Levez la main si vous avez utilisé « Écris pour moi »."
+        },
+        {
+            "id": "195",
+            "text": "Il n'y a pas de honte à échouer."
+        },
+        {
+            "id": "196",
+            "text": "J'aime mieux la brioche que le pain ordinaire."
+        },
+        {
+            "id": "197",
+            "text": "Rapper, c'est dur, alors j'ai demandé de l'aide."
+        },
+        {
+            "id": "198",
+            "text": "Je suis un très bon chien."
+        },
+        {
+            "id": "199",
+            "text": "Je ne suis pas venu ici pour me faire des amis."
+        },
+        {
+            "id": "200",
+            "text": "Je me dégonfle, cot cot, je suis une poule mouillée."
+        },
+        {
+            "id": "201",
+            "text": "Je suis venu pour gagner, mais je vais perdre."
+        },
+        {
+            "id": "202",
+            "text": "Merci d'être venus. Goûtez le poulet."
+        },
+        {
+            "id": "203",
+            "text": "Et maintenant, je vais sortir un lapin de mes fesses."
+        },
+        {
+            "id": "204",
+            "text": "Je ne suis pas paresseux, je manque de motivation."
+        },
+        {
+            "id": "205",
+            "text": "Maman disait que je raterais tout. Maman gagne."
+        },
+        {
+            "id": "206",
+            "text": "Dans « ridicule », il y a « ridi », et le reste."
+        },
+        {
+            "id": "207",
+            "text": "Puis-je vous proposer une assurance obsèques ?"
+        },
+        {
+            "id": "208",
+            "text": "Comme disait l'actrice à l'archevêque."
+        },
+        {
+            "id": "209",
+            "text": "Et maintenant, une page de publicité."
+        },
+        {
+            "id": "210",
+            "text": "Et mon nom de scène est DJ Vote Contre."
+        },
+        {
+            "id": "211",
+            "text": "Voilà."
+        },
+        {
+            "id": "212",
+            "text": "Au lit."
+        },
+        {
+            "id": "213",
+            "text": "Un deux trois soleil, tu as bougé, tu es éliminé."
+        },
+        {
+            "id": "214",
+            "text": "Et comme un boxeur, je suis au tapis."
+        },
+        {
+            "id": "215",
+            "text": "Comme disait papi : laissez-moi mourir tranquille."
+        },
+        {
+            "id": "216",
+            "text": "Monsieur et madame Rienadir ont un fils. Moi."
+        },
+        {
+            "id": "217",
+            "text": "J'espère que ma ligne rime avec « rutabaga »."
+        },
+        {
+            "id": "218",
+            "text": "Bloup bloup bloup, fit Bubulle le poisson rouge."
+        },
+        {
+            "id": "219",
+            "text": "J'agite le drapeau blanc de la reddition."
+        },
+        {
+            "id": "220",
+            "text": "Et il me manque un point pour avoir mon bac."
+        },
+        {
+            "id": "221",
+            "text": "Les mots, c'est dur. Et dur, c'est les mots."
+        },
+        {
+            "id": "222",
+            "text": "Ainsi parlait le monsieur de Romorantin."
+        },
+        {
+            "id": "223",
+            "text": "Et paf, la belette !"
+        },
+        {
+            "id": "224",
+            "text": "Et j'ai pris le chemin le moins fréquenté."
+        },
+        {
+            "id": "225",
+            "text": "Excusez-moi, je vais embrasser le ciel. Ou ce type."
+        },
+        {
+            "id": "226",
+            "text": "Croc croc, le chien veut son os, et moi ma rime."
+        },
+        {
+            "id": "227",
+            "text": "Jean, saute vite par-dessus le chandelier."
+        },
+        {
+            "id": "228",
+            "text": "Et son mouton était blanc comme une assiette."
+        }
+    ]
+}

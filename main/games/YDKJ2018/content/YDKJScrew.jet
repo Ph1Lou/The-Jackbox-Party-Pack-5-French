@@ -1,0 +1,92 @@
+{
+    "content":[
+        {
+            "id":"RemoveVowels",
+            
+            "controllerText":"Tu t’es fait visser ! Pour toi, fini les voyelles !",
+            "controllerName":"Dévoyellisé",
+            
+            "power":0
+        },
+        {
+            "id":"TinyFont",
+            
+            "controllerText":"Tu t’es fait visser ! J’espère que tu as tes lunettes.",
+            "controllerName":"Petits caractères",
+            
+            "power":0
+        },
+		{
+            "id":"HugeFont",
+            
+            "controllerText":"Tu t’es fait visser ! J’espère que tu as un téléphone énorme.",
+            "controllerName":"Gros caractères",
+            
+            "power":0
+        },
+        {
+            "id":"Hashtag",
+            
+            "controllerText":"Tu t’es fait visser ! MDR, genre, je rigole.",
+            "controllerName":"Hashtagué",
+            
+            "power":0
+        },
+        {
+            "id":"TextColor",
+            
+            "controllerText":"Tu t’es fait visser ! Essaie donc de répondre, MAINTENANT !",
+            "controllerName":"Nuances de gris",
+            
+            "power":0
+        },
+        {
+            "id":"Mirror",
+            
+            "controllerText":"Tu t’es fait visser ! Essaie donc de répondre, MAINTENANT !",
+            "controllerName":"Miroir, miroir",
+            
+            "power":0
+        },
+        {
+            "id":"PassCode",
+            
+            "controllerText":"Tu t’es fait visser ! Essaie donc de répondre, MAINTENANT !",
+            "controllerName":"Mot de passe",
+            
+            "power":1
+        },
+        {
+            "id":"Flip",
+            
+            "controllerText":"Tu t’es fait visser ! Essaie donc de répondre, MAINTENANT !",
+            "controllerName":"Tête en bas",
+            
+            "power":1
+        },
+        {
+            "id":"NameChange",
+            
+            "controllerText":"Tu t’es fait visser ! Essaie donc de répondre, MAINTENANT !",
+            "controllerName":"Changement de nom",
+            
+            "power":1
+        },
+        {
+            "id":"Screensaver",
+            
+            "controllerText":"Tu t’es fait visser ! Essaie donc de répondre, MAINTENANT !",
+            "controllerName":"Écran de veille",
+            
+            "power":1
+        },
+        {
+            "id":"TOS",
+            
+            "controllerText":"Tu t’es fait visser ! Essaie donc de répondre, MAINTENANT !",
+            "controllerName":"Fausses conditions d’utilisation",
+            
+            "power":1
+        }
+    ]
+}

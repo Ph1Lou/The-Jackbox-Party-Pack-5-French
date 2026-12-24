@@ -8,7 +8,7 @@ Ce repository contient les traductions de la communauté française pour le jeu 
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
 | YDKJ Full Stream  | ❌ | ❌ | ❌ | ❌ | |
 | Split The Room  | ✅ | ✅ | ✅ | ❌ | MisterShaokahn | 
-| Mad Verse City  | ⚪ | ❌ | ❌ | ❌ | |
+| Mad Verse City  | ✅ | ✅ | ❌ | ⚪ (IA) | [Ph1Lou](https://github.com/Ph1Lou) |
 | Zeeple Dome  | ❌ | ❌ | ❌ | ❌ | |
 | Patently Stupid | ✅ | ✅ | ✅ | ❌ | [Alexis](https://github.com/AlexisL61) |
 

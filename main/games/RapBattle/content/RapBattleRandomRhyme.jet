@@ -1,0 +1,716 @@
+{
+    "content": [
+        {
+            "id": "001",
+            "text": "J'ai eu la flemme de commencer à taper."
+        },
+        {
+            "id": "002",
+            "text": "Devinez qui n'a rien écrit du tout."
+        },
+        {
+            "id": "003",
+            "text": "« C'est l'heure d'écrire », je n'ai pas bien compris."
+        },
+        {
+            "id": "004",
+            "text": "Ce jeu serait plus facile si je savais lire."
+        },
+        {
+            "id": "005",
+            "text": "Finir les choses, moi, ça ne m'intéresse pas trop."
+        },
+        {
+            "id": "006",
+            "text": "Mais où est ce fichu bouton Envoyer ?"
+        },
+        {
+            "id": "007",
+            "text": "La prochaine fois, je serai peut-être attentif."
+        },
+        {
+            "id": "008",
+            "text": "Ma réponse allait être géniale, croyez-moi."
+        },
+        {
+            "id": "009",
+            "text": "J'ai préféré me curer le nez plutôt que de répondre."
+        },
+        {
+            "id": "010",
+            "text": "Suivre les consignes, c'est difficile !"
+        },
+        {
+            "id": "011",
+            "text": "On devrait peut-être allonger les chronomètres."
+        },
+        {
+            "id": "012",
+            "text": "Ça ne rime pas parce que je n'ai rien écrit."
+        },
+        {
+            "id": "013",
+            "text": "Je ne comprends pas… Mon téléphone, c'est la manette ?"
+        },
+        {
+            "id": "014",
+            "text": "Je n'ai rien tapé, faites-moi honte."
+        },
+        {
+            "id": "015",
+            "text": "Je m'en fichais trop pour finir cette rime."
+        },
+        {
+            "id": "016",
+            "text": "J'avais trop peur d'écrire, l'ordinateur a choisi."
+        },
+        {
+            "id": "017",
+            "text": "Je n'ai pas touché le bon bouton, d'où cette rime nulle."
+        },
+        {
+            "id": "018",
+            "text": "C'était à moi et j'ai paniqué. Pardon."
+        },
+        {
+            "id": "019",
+            "text": "Le saviez-vous ? Sans réponse, une phrase apparaît."
+        },
+        {
+            "id": "020",
+            "text": "Je suis incapable de suivre les consignes."
+        },
+        {
+            "id": "021",
+            "text": "Voilà ! C'est tout ce que j'avais à taper !"
+        },
+        {
+            "id": "022",
+            "text": "Attendez ! Je n'ai pas écrit ça, moi ! Hé !"
+        },
+        {
+            "id": "023",
+            "text": "Pour la prochaine fois : votre rime va ici."
+        },
+        {
+            "id": "024",
+            "text": "Il doit y avoir un problème avec mon téléphone."
+        },
+        {
+            "id": "025",
+            "text": "Je crois que j'ai peut-être oublié un truc…"
+        },
+        {
+            "id": "026",
+            "text": "Laissez-moi gagner même si je n'ai rien écrit."
+        },
+        {
+            "id": "027",
+            "text": "Je n'ai rien envoyé, je ferai mieux la prochaine fois."
+        },
+        {
+            "id": "028",
+            "text": "Et c'est tout ce que j'ai écrit, désolé."
+        },
+        {
+            "id": "029",
+            "text": "Et là, j'ai oublié d'écrire quelque chose."
+        },
+        {
+            "id": "030",
+            "text": "Et là, j'ai gâché la partie de tout le monde."
+        },
+        {
+            "id": "031",
+            "text": "Désormais, je taperai plus et je parlerai moins."
+        },
+        {
+            "id": "032",
+            "text": "Oups ! On dirait que je n'ai pas fini ma rime."
+        },
+        {
+            "id": "033",
+            "text": "J'aurais vraiment aimé finir cette rime."
+        },
+        {
+            "id": "034",
+            "text": "La prochaine fois, j'écrirai, fini la paresse."
+        },
+        {
+            "id": "035",
+            "text": "Je suis trop pacifiste pour tuer ce couplet."
+        },
+        {
+            "id": "036",
+            "text": "Je laisse l'ordinateur répondre n'importe quoi !"
+        },
+        {
+            "id": "037",
+            "text": "(Cet espace est laissé vide volontairement.)"
+        },
+        {
+            "id": "038",
+            "text": "D'accord, mais je parie que la prochaine sera parfaite."
+        },
+        {
+            "id": "039",
+            "text": "Ton couplet m'a tellement ennuyé que j'ai dormi."
+        },
+        {
+            "id": "040",
+            "text": "Oh, et puis zut, laissez gagner mon adversaire."
+        },
+        {
+            "id": "041",
+            "text": "J'étais bien trop fatigué pour remplir la suite."
+        },
+        {
+            "id": "042",
+            "text": "Ils ont écrit ça pour moi, parce que je suis nul."
+        },
+        {
+            "id": "043",
+            "text": "Pardon, je pensais à faire des bisous."
+        },
+        {
+            "id": "044",
+            "text": "Oh non, je n'ai presque plus de te"
+        },
+        {
+            "id": "045",
+            "text": "Prends mes clés, j'ai trop sommeil pour jouer."
+        },
+        {
+            "id": "046",
+            "text": "Désolé, je dois être un peu nouille."
+        },
+        {
+            "id": "047",
+            "text": "Je ne sais même pas écrire une toute petite ligne."
+        },
+        {
+            "id": "048",
+            "text": "Pfff, il y a vraiment beaucoup trop de mots !"
+        },
+        {
+            "id": "049",
+            "text": "À la prochaine manche, je parlerai peut-être moins."
+        },
+        {
+            "id": "050",
+            "text": "Oups… Je devais faire quelque chose ?"
+        },
+        {
+            "id": "051",
+            "text": "Attendez ! Il y a une limite de temps ?!"
+        },
+        {
+            "id": "052",
+            "text": "Pardon, je pensais très fort à une tartine."
+        },
+        {
+            "id": "053",
+            "text": "Impossible de réfléchir, je me noyais dans tes yeux."
+        },
+        {
+            "id": "054",
+            "text": "Même une ligne minuscule, c'est trop pour moi."
+        },
+        {
+            "id": "055",
+            "text": "Je ne vais pas écrire juste parce qu'on me le demande."
+        },
+        {
+            "id": "056",
+            "text": "Pas de rime cette fois. À part celle-là, peut-être…"
+        },
+        {
+            "id": "057",
+            "text": "Écrire avec les suggestions du clavier, c'est midi !"
+        },
+        {
+            "id": "058",
+            "text": "Passez-moi un ballon, vu que je me suis dégonflé."
+        },
+        {
+            "id": "059",
+            "text": "Ne m'invitez plus jamais à jouer."
+        },
+        {
+            "id": "060",
+            "text": "Je me suis endormi. On fait quoi, là ?"
+        },
+        {
+            "id": "061",
+            "text": "Rien ne sert de courir, il faut… rien."
+        },
+        {
+            "id": "062",
+            "text": "Que quelqu'un prenne ma place, vite."
+        },
+        {
+            "id": "063",
+            "text": "Je n'ai plus de temps parce que je suis un gros bêta."
+        },
+        {
+            "id": "064",
+            "text": "Vous saviez qu'il fallait taper des mots, vous ?"
+        },
+        {
+            "id": "065",
+            "text": "Ne me regardez pas, sauf si vous aimez la honte."
+        },
+        {
+            "id": "066",
+            "text": "Désolé, je n'avais rien d'autre à dire."
+        },
+        {
+            "id": "067",
+            "text": "Réveillez-moi quand ce sera l'heure de jouer."
+        },
+        {
+            "id": "068",
+            "text": "Qui va à la sieste perd sa place."
+        },
+        {
+            "id": "069",
+            "text": "Bon, c'est plutôt gênant."
+        },
+        {
+            "id": "070",
+            "text": "Je n'ai rien écrit. Je suis trop triste."
+        },
+        {
+            "id": "071",
+            "text": "Au lieu de lâcher le micro, j'ai lâché l'affaire."
+        },
+        {
+            "id": "072",
+            "text": "Et les violettes sont bleues, comme ma page blanche."
+        },
+        {
+            "id": "073",
+            "text": "Je ne dormais pas ! Je reposais mes yeux !"
+        },
+        {
+            "id": "074",
+            "text": "Ce n'est pas ma faute, c'est mon clavier."
+        },
+        {
+            "id": "075",
+            "text": "Oui, je sais, ça se présente mal. Je peux expliquer."
+        },
+        {
+            "id": "076",
+            "text": "Je n'écrirai peut-être plus rien de la partie."
+        },
+        {
+            "id": "077",
+            "text": "Et voici le moment où je me ridiculise."
+        },
+        {
+            "id": "078",
+            "text": "La création ne devrait pas avoir de limite de temps."
+        },
+        {
+            "id": "079",
+            "text": "J'imagine qu'il faut une rime avec « marsupilami »."
+        },
+        {
+            "id": "080",
+            "text": "Disparu : un auteur de rimes."
+        },
+        {
+            "id": "081",
+            "text": "Ô douleur ! Personne ne connaît ma souffrance."
+        },
+        {
+            "id": "082",
+            "text": "Je n'ai plus de mots, à part ceux-là, qui sont nuls."
+        },
+        {
+            "id": "083",
+            "text": "Gagner, c'est pour les perdants. Je ne céderai pas."
+        },
+        {
+            "id": "084",
+            "text": "Oupsidoupsi."
+        },
+        {
+            "id": "085",
+            "text": "J'ai fait de mon mieux et ça n'a pas marché."
+        },
+        {
+            "id": "086",
+            "text": "Je veux vous entendre crier « OH NON »."
+        },
+        {
+            "id": "087",
+            "text": "Ce n'est pas mon grand retour. Je n'ai rien fait."
+        },
+        {
+            "id": "088",
+            "text": "(Doigts dans les oreilles) LALALALALALALA."
+        },
+        {
+            "id": "089",
+            "text": "Même une pizza ne peut pas réparer ça."
+        },
+        {
+            "id": "090",
+            "text": "Merci Jackbox d'avoir complété cette rime."
+        },
+        {
+            "id": "091",
+            "text": "Il n'y a personne. Laissez un rap après le BIIIIIIP."
+        },
+        {
+            "id": "092",
+            "text": "Ah non, moi, je ne jouais même pas."
+        },
+        {
+            "id": "093",
+            "text": "Tapé dé mo sé dificil é bète."
+        },
+        {
+            "id": "094",
+            "text": "Si je dis mon rap tout haut, il ne se réalisera pas."
+        },
+        {
+            "id": "095",
+            "text": "J'étais sur les réseaux au lieu de chercher une rime."
+        },
+        {
+            "id": "096",
+            "text": "C'est la manche d'entraînement, hein ?"
+        },
+        {
+            "id": "097",
+            "text": "D'accord, c'est vrai ! Je n'ai QUE ma beauté."
+        },
+        {
+            "id": "098",
+            "text": "Quelqu'un a un chargeur de téléphone ?"
+        },
+        {
+            "id": "099",
+            "text": "Quelle excuse vous paraît la plus crédible ?"
+        },
+        {
+            "id": "100",
+            "text": "C'est moi qui ai écrit ça ? Ou un fantôme ?"
+        },
+        {
+            "id": "101",
+            "text": "Montez le chauffage, je suis resté figé."
+        },
+        {
+            "id": "102",
+            "text": "C'est gentil d'avoir rempli cette ligne pour moi."
+        },
+        {
+            "id": "103",
+            "text": "Au moins, mes cheveux sont bien coiffés."
+        },
+        {
+            "id": "104",
+            "text": "Ne parlez jamais de cet échec à ma famille."
+        },
+        {
+            "id": "105",
+            "text": "C'est moi, ou « rythme » s'écrit bizarrement ?"
+        },
+        {
+            "id": "106",
+            "text": "J'ai oublié le code de mon téléphone."
+        },
+        {
+            "id": "107",
+            "text": "Je tiens beaucoup à rester celui que personne n'attend."
+        },
+        {
+            "id": "108",
+            "text": "Taper des trucs, c'est pour les nuls !"
+        },
+        {
+            "id": "109",
+            "text": "Dans un film d'horreur, je mourrais en premier."
+        },
+        {
+            "id": "110",
+            "text": "Une limite de temps, c'est surtout un conseil, non ?"
+        },
+        {
+            "id": "111",
+            "text": "Si je suis tout rouge, c'est que je m'étouffe."
+        },
+        {
+            "id": "112",
+            "text": "Ne reparlons plus jamais de mon échec."
+        },
+        {
+            "id": "113",
+            "text": "Attendez… si ce n'est pas moi qui ai écrit ça… qui ?!"
+        },
+        {
+            "id": "114",
+            "text": "Cinq euros à qui veut bien écrire à ma place."
+        },
+        {
+            "id": "115",
+            "text": "On peut revoir les instructions ?"
+        },
+        {
+            "id": "116",
+            "text": "Quelqu'un a vu mon téléphone… ah, le voilà."
+        },
+        {
+            "id": "117",
+            "text": "Mais sérieusement… on commande à manger ?"
+        },
+        {
+            "id": "118",
+            "text": "Des doigts paresseux font le bonheur des ordinateurs."
+        },
+        {
+            "id": "119",
+            "text": "Je ne sais ni taper en rythme, ni répondre à temps."
+        },
+        {
+            "id": "120",
+            "text": "Nouveau micro, c'est qui ?"
+        },
+        {
+            "id": "121",
+            "text": "Merci de fleurir la tombe de mon score."
+        },
+        {
+            "id": "122",
+            "text": "Quelqu'un peut me dire ce qu'est un verbe ?"
+        },
+        {
+            "id": "123",
+            "text": "Ce n'est pas ma faute, j'ai le pire robot."
+        },
+        {
+            "id": "124",
+            "text": "J'ai rêvé que je faisais une battle de rap, bizarre."
+        },
+        {
+            "id": "125",
+            "text": "J'ai entendu un bruit dehors ! Je vais voir !"
+        },
+        {
+            "id": "126",
+            "text": "Cette ligne était trop dévastatrice pour enchaîner."
+        },
+        {
+            "id": "127",
+            "text": "Pour gagner, le mieux, c'est de ne pas jouer."
+        },
+        {
+            "id": "128",
+            "text": "Dans un monde parallèle, j'avais une super rime."
+        },
+        {
+            "id": "129",
+            "text": "Selon la physique, je dois rester au repos."
+        },
+        {
+            "id": "130",
+            "text": "J'aurais bien besoin d'une doublure."
+        },
+        {
+            "id": "131",
+            "text": "Mon téléphone est chargé, mais pas mon cerveau."
+        },
+        {
+            "id": "132",
+            "text": "Je n'aurai pas de trophée, c'est ça ?"
+        },
+        {
+            "id": "133",
+            "text": "Mon médecin me déconseille de rimer."
+        },
+        {
+            "id": "134",
+            "text": "Attendez… On parlait de quoi, déjà ?"
+        },
+        {
+            "id": "135",
+            "text": "J'ai perdu ma rime, tu me donnes la tienne ?"
+        },
+        {
+            "id": "136",
+            "text": "À suivre… ?"
+        },
+        {
+            "id": "137",
+            "text": "Il y a de la confiture sur mon écran !"
+        },
+        {
+            "id": "138",
+            "text": "Ces règles m'embrouillent et m'énervent."
+        },
+        {
+            "id": "139",
+            "text": "Ce geste charitable est déductible de mes impôts."
+        },
+        {
+            "id": "140",
+            "text": "Appelez la police des rimes, j'ai enfreint la loi."
+        },
+        {
+            "id": "141",
+            "text": "Le temps est relatif… relativement compliqué."
+        },
+        {
+            "id": "142",
+            "text": "JE N'AVAIS QU'UNE SEULE CHOSE À FAIRE."
+        },
+        {
+            "id": "143",
+            "text": "Voilà à quoi ressemble un beau ratage."
+        },
+        {
+            "id": "144",
+            "text": "Tous les autres ont suivi les instructions, eux ?"
+        },
+        {
+            "id": "145",
+            "text": "Je ne sais pas mentir. Je n'ai pas eu le temps."
+        },
+        {
+            "id": "146",
+            "text": "La vie offre une seconde chance. Mais pas là."
+        },
+        {
+            "id": "147",
+            "text": "La vie est belle, et ça m'a distrait."
+        },
+        {
+            "id": "148",
+            "text": "Attendez, je n'étais pas prêt."
+        },
+        {
+            "id": "149",
+            "text": "J'ai tout raté. Je connais la sortie."
+        },
+        {
+            "id": "150",
+            "text": "Je n'ai rien du tout, et je n'ai pas honte !"
+        },
+        {
+            "id": "151",
+            "text": "C'est un algo-rythme qui a écrit ça."
+        },
+        {
+            "id": "152",
+            "text": "J'assume mon choix de ne pas envoyer de rime."
+        },
+        {
+            "id": "153",
+            "text": "Regardez bien, je me tire une balle dans le pied."
+        },
+        {
+            "id": "154",
+            "text": "Le temps est un concept qui m'échappe."
+        },
+        {
+            "id": "155",
+            "text": "C'est vide, parce que je suis un nigaud."
+        },
+        {
+            "id": "156",
+            "text": "Toc toc ! Qui est là ? Pas moi !"
+        },
+        {
+            "id": "157",
+            "text": "Et voilà comment on tue un bon flow."
+        },
+        {
+            "id": "158",
+            "text": "Oh, vous m'attendiez ? Alors je suis un âne."
+        },
+        {
+            "id": "159",
+            "text": "J'ai pris un mur. Quelqu'un a un café ?"
+        },
+        {
+            "id": "160",
+            "text": "Pauvre de moi. Pauvre de moi. Pauvre de moi."
+        },
+        {
+            "id": "161",
+            "text": "Je vais maintenant ramper sous ce gros caillou."
+        },
+        {
+            "id": "162",
+            "text": "Oh là là, mais où est donc passé le temps ?"
+        },
+        {
+            "id": "163",
+            "text": "Pardon, j'ai les mains prises. J'ai tapé avec le nez."
+        },
+        {
+            "id": "164",
+            "text": "J'ai complètement oublié ce que j'allais dire."
+        },
+        {
+            "id": "165",
+            "text": "Méditez ça pendant que je reste planté là."
+        },
+        {
+            "id": "166",
+            "text": "Et soudain, me voilà sans voix."
+        },
+        {
+            "id": "167",
+            "text": "Excusez-moi, j'ai un rôti au four."
+        },
+        {
+            "id": "168",
+            "text": "Non, ne vous levez pas. Je connais le chemin."
+        },
+        {
+            "id": "169",
+            "text": "Désolé, je n'ai plus de batterie, je cherche mon câble."
+        },
+        {
+            "id": "170",
+            "text": "J'ai du mal à finir ce que je"
+        },
+        {
+            "id": "171",
+            "text": "Oh, attendez. J'ai raté quelque chose ?"
+        },
+        {
+            "id": "172",
+            "text": "Hélas, je ne peux pas le prouver pour l'instant."
+        },
+        {
+            "id": "173",
+            "text": "Je vais à la cuisine. Je vous ressers ?"
+        },
+        {
+            "id": "174",
+            "text": "Oui, essayez d'oublier cette dernière partie."
+        },
+        {
+            "id": "175",
+            "text": "En vérité, le hip-hop, je découvre."
+        },
+        {
+            "id": "176",
+            "text": "Oh, je ne savais pas qu'il y avait deux parties."
+        },
+        {
+            "id": "177",
+            "text": "Ce que j'ai dit en premier se suffit à lui-même."
+        },
+        {
+            "id": "178",
+            "text": "Youpi tralala. Saperlipopette !"
+        }
+    ]
+}

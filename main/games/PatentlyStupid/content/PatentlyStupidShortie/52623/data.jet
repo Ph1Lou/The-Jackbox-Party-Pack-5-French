@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"rire|mâcher la bouche ouverte|réciter de la poésie","n":"Decoys"},{"t":"S","v":"J'agace les gens dès que je commence à <BLANK> !","n":"PromptText"},{"s":"TOBY: J'agace les gens dès que je commence à faire ÇA !","t":"A","v":"752583_1","n":"PromptAudio"}]}

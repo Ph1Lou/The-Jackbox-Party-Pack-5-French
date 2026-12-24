@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"un animal|une pizza|des cheveux","n":"Decoys"},{"t":"S","v":"Il me faut <BLANK>, et vite !","n":"PromptText"},{"s":"TOBY: Il me faut \u00c7A, et vite !","t":"A","v":"755659_1","n":"PromptAudio"}]}

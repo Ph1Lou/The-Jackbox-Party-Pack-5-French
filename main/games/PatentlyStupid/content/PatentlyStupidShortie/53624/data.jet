@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"la banane | le chien | la poubelle vieille de 10 semaines","n":"Decoys"},{"t":"S","v":"Chez moi, ça sent toujours <BLANK> !","n":"PromptText"},{"s":"TOBY: Chez moi, ça sent toujours ÇA !","t":"A","v":"765692_1","n":"PromptAudio"}]}

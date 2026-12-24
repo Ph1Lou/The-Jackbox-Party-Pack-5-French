@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"des gens riches | un piège à touristes | des carottes cuites","n":"Decoys"},{"t":"S","v":"Je trouve très désagréable d'avoir affaire à <BLANK>.","n":"PromptText"},{"s":"TOBY: Je trouve très désagréable d'avoir affaire à ÇA.","t":"A","v":"760178_2","n":"PromptAudio"}]}

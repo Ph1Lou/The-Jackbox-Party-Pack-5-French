@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"Charlie | un homme bien | une raison d'aller travailler","n":"Decoys"},{"t":"S","v":"C'est de plus en plus dur de trouver <BLANK> !","n":"PromptText"},{"s":"TOBY: C'est de plus en plus dur de trouver ÇA !","t":"A","v":"767573_1","n":"PromptAudio"}]}

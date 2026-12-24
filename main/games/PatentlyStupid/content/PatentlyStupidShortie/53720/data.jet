@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"mes chaussures | mes jouets | mon fromage","n":"Decoys"},{"t":"S","v":"Il me faut un endroit rien que pour <BLANK> !","n":"PromptText"},{"s":"TOBY: Il me faut un endroit pour \u00c7A !","t":"A","v":"766836_1","n":"PromptAudio"}]}

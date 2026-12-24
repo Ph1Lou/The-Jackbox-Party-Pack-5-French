@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"des spaghettis bolognaise | des billets de tombola | des ballons","n":"Decoys"},{"t":"S","v":"Les gens me demandent toujours <BLANK>.","n":"PromptText"},{"s":"TOBY: Les gens me demandent toujours ÇA.","t":"A","v":"757493_4","n":"PromptAudio"}]}

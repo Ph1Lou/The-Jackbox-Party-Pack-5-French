@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"les enfants | des incendies impr\u00e9vus | un exc\u00e8s de poivre","n":"Decoys"},{"t":"S","v":"Mes vacances sont toujours g\u00e2ch\u00e9es par <BLANK> !","n":"PromptText"},{"s":"TOBY: Mes vacances finissent toujours g\u00e2ch\u00e9es par \u00c7A !","t":"A","v":"765499_2","n":"PromptAudio"}]}

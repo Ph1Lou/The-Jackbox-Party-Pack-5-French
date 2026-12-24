@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"la m\u00e9moire|mon serpent|ma brosse \u00e0 dents","n":"Decoys"},{"t":"S","v":"Je perds toujours <BLANK> !","n":"PromptText"},{"s":"TOBY: Je perds toujours \u00c7A !","t":"A","v":"752577_2","n":"PromptAudio"}]}

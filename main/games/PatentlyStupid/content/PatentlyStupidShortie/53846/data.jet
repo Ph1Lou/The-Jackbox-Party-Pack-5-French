@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"parler|faire caca|révéler des secrets","n":"Decoys"},{"t":"S","v":"On me dit d'arrêter de <BLANK> !","n":"PromptText"},{"s":"TOBY: On me dit d'arrêter de faire ÇA !","t":"A","v":"767638_1","n":"PromptAudio"}]}

@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"faire caca|m'habiller|petit-d\u00e9jeuner","n":"Decoys"},{"t":"S","v":"J'aimerais <BLANK> plus vite !","n":"PromptText"},{"s":"TOBY: J'aimerais faire \u00c7A plus vite !","t":"A","v":"767656_1","n":"PromptAudio"}]}

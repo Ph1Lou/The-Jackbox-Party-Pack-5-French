@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"mes vêtements | mes Picasso | mon charisme","n":"Decoys"},{"t":"S","v":"J'en ai marre que mon conjoint me prenne <BLANK> !","n":"PromptText"},{"s":"TOBY: J'en ai marre que mon conjoint me prenne ÇA !","t":"A","v":"761488_1","n":"PromptAudio"}]}

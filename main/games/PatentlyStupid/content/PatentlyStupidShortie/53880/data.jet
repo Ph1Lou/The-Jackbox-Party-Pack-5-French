@@ -1,0 +1,1 @@
+{"fields":[{"t":"B","v":"true","n":"HasPromptAudio"},{"t":"S","v":"se laver | m'inviter à déjeuner | tirer la chasse","n":"Decoys"},{"t":"S","v":"Mes collègues refusent de <BLANK> !","n":"PromptText"},{"s":"TOBY: Mes collègues refusent de faire ÇA !","t":"A","v":"767740_1","n":"PromptAudio"}]}
